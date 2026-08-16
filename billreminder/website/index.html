@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BillRemind — Hỗ trợ / Support</title>
+<meta name="description" content="Trang hỗ trợ BillRemind — ứng dụng nhắc hóa đơn và subscription, hoạt động hoàn toàn offline.">
+<style>
+/* BillRemind site — palette matched to the app. */
+:root {
+  --primary: #4F7DF3;
+  --primary-strong: #1A53C8;
+  --bg: #F7F8FC;
+  --surface: #FFFFFF;
+  --text: #172033;
+  --muted: #667085;
+  --border: #E4E8F0;
+  --teal: #00BFA6;
+  --mint: #E8FBF6;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --primary-strong: #9DB8FF;
+    --bg: #0E1220;
+    --surface: #161B2E;
+    --text: #EEF1F7;
+    --muted: #9BA3B4;
+    --border: #232A42;
+    --mint: #12291F;
+  }
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  padding: 0 20px 72px;
+  background: var(--bg);
+  color: var(--text);
+  font: 17px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  -webkit-text-size-adjust: 100%;
+}
+
+.wrap { max-width: 720px; margin: 0 auto; }
+
+header { padding: 56px 0 12px; }
+
+.brand {
+  display: flex; align-items: center; gap: 14px;
+  font-size: 24px; font-weight: 700; color: var(--primary-strong);
+  text-decoration: none;
+}
+.brand .mark {
+  width: 44px; height: 44px; border-radius: 12px; flex: none;
+  background: var(--primary); color: #fff;
+  display: grid; place-items: center; font-size: 22px;
+}
+
+h1 { font-size: 32px; line-height: 1.25; margin: 28px 0 6px; }
+h2 { font-size: 21px; margin: 34px 0 10px; }
+h3 { font-size: 17px; margin: 22px 0 6px; }
+
+.updated { color: var(--muted); font-size: 15px; margin: 0 0 8px; }
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 20px 22px;
+  margin: 18px 0;
+}
+.card.highlight { background: var(--mint); border-color: transparent; }
+
+ul { padding-left: 22px; }
+li { margin: 6px 0; }
+
+a { color: var(--primary); }
+
+/* Language toggle — both languages ship in the HTML, so the page still reads
+   fine if scripting is unavailable. */
+.langs { display: flex; gap: 8px; margin: 22px 0 4px; }
+.langs button {
+  font: inherit; font-size: 15px; font-weight: 600;
+  padding: 8px 16px; border-radius: 999px; cursor: pointer;
+  background: var(--surface); color: var(--muted);
+  border: 1px solid var(--border);
+}
+.langs button[aria-selected="true"] {
+  background: var(--primary); color: #fff; border-color: transparent;
+}
+
+footer {
+  margin-top: 44px; padding-top: 22px;
+  border-top: 1px solid var(--border);
+  color: var(--muted); font-size: 15px;
+}
+footer a { margin-right: 16px; }
+
+code {
+  background: var(--bg); border: 1px solid var(--border);
+  padding: 1px 6px; border-radius: 6px; font-size: 15px;
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <a class="brand" href="./"><span class="mark">🔔</span> BillRemind</a>
+  </header>
+
+  <div class="langs">
+    <button type="button" data-lang="vi" aria-selected="true">Tiếng Việt</button>
+    <button type="button" data-lang="en" aria-selected="false">English</button>
+  </div>
+
+  <!-- ============================ VIETNAMESE ============================ -->
+  <section data-section="vi">
+    <h1>Hỗ trợ</h1>
+    <p class="updated">BillRemind — nhắc hóa đơn &amp; subscription, hoạt động hoàn toàn offline.</p>
+
+    <div class="card highlight">
+      <strong>Cần giúp đỡ?</strong><br>
+      Gửi email tới <a href="mailto:dzungvucs@gmail.com">dzungvucs@gmail.com</a>.
+      Mình thường trả lời trong vòng 1–2 ngày làm việc.<br>
+      Để được hỗ trợ nhanh hơn, hãy cho biết phiên bản iOS và mô tả ngắn gọn vấn đề bạn gặp.
+    </div>
+
+    <h2>Câu hỏi thường gặp</h2>
+
+    <h3>App không hiện thông báo nhắc?</h3>
+    <ul>
+      <li>Vào <strong>Cài đặt iOS → BillRemind → Thông báo</strong> và bật “Cho phép thông báo”.</li>
+      <li>Kiểm tra chế độ <strong>Không làm phiền</strong> hoặc <strong>Chế độ tập trung</strong> có đang bật không.</li>
+      <li>Trong app, mở <strong>Cài đặt → Gửi thử thông báo</strong> để kiểm tra nhanh.</li>
+      <li>Nhắc hẹn chỉ được tạo <em>sau khi</em> bạn xác nhận lưu khoản — bản nháp không tạo nhắc hẹn.</li>
+    </ul>
+
+    <h3>Tôi đã mua Pro nhưng tính năng vẫn bị khóa?</h3>
+    <p>
+      Mở <strong>Cài đặt → Nâng cấp lên Pro</strong> rồi nhấn <strong>“Khôi phục mua trước đó”</strong>.
+      Hãy đảm bảo bạn đang đăng nhập đúng Apple ID đã dùng để mua. Pro là gói mua một lần,
+      dùng mãi mãi — không phải thuê bao.
+    </p>
+
+    <h3>Chuyển dữ liệu sang máy mới thế nào?</h3>
+    <p>
+      Vào <strong>Cài đặt → Sao lưu &amp; Chuyển dữ liệu → Xuất</strong> để tạo file sao lưu, gửi file đó
+      sang máy mới (AirDrop, email, ổ đĩa đám mây…), rồi chọn <strong>Nhập</strong> trên máy mới.
+      Vì app không có máy chủ nên dữ liệu không tự đồng bộ — bạn chủ động chuyển bằng file.
+    </p>
+
+    <h3>Dữ liệu của tôi có được tải lên mạng không?</h3>
+    <p>
+      Không. BillRemind hoạt động hoàn toàn trên máy của bạn và không gửi dữ liệu đi đâu cả.
+      Xem thêm ở <a href="privacy.html">Chính sách quyền riêng tư</a>.
+    </p>
+
+    <h3>Xóa toàn bộ dữ liệu?</h3>
+    <p>
+      <strong>Cài đặt → Xóa toàn bộ dữ liệu</strong>. Thao tác này không thể hoàn tác, nên hãy sao lưu trước nếu cần.
+    </p>
+  </section>
+
+  <!-- ============================== ENGLISH ============================== -->
+  <section data-section="en" hidden>
+    <h1>Support</h1>
+    <p class="updated">BillRemind — bill &amp; subscription reminders that work entirely offline.</p>
+
+    <div class="card highlight">
+      <strong>Need help?</strong><br>
+      Email <a href="mailto:dzungvucs@gmail.com">dzungvucs@gmail.com</a>.
+      I usually reply within 1–2 business days.<br>
+      Including your iOS version and a short description of the problem helps me answer faster.
+    </div>
+
+    <h2>Frequently asked questions</h2>
+
+    <h3>Reminders aren’t showing up</h3>
+    <ul>
+      <li>Open <strong>iOS Settings → BillRemind → Notifications</strong> and enable “Allow Notifications”.</li>
+      <li>Check whether <strong>Do Not Disturb</strong> or a <strong>Focus</strong> mode is on.</li>
+      <li>In the app, use <strong>Settings → Send a test notification</strong> for a quick check.</li>
+      <li>Reminders are only created <em>after</em> you confirm and save a bill — drafts don’t schedule anything.</li>
+    </ul>
+
+    <h3>I bought Pro but the features are still locked</h3>
+    <p>
+      Open <strong>Settings → Upgrade to Pro</strong> and tap <strong>“Restore previous purchase”</strong>.
+      Make sure you’re signed in with the same Apple ID used for the purchase. Pro is a one-time
+      purchase, not a subscription.
+    </p>
+
+    <h3>How do I move my data to a new phone?</h3>
+    <p>
+      Go to <strong>Settings → Backup &amp; Transfer → Export</strong> to create a backup file, send it to the
+      new device (AirDrop, email, a cloud drive…), then choose <strong>Import</strong> there.
+      The app has no server, so nothing syncs automatically — you move the file yourself.
+    </p>
+
+    <h3>Is my data uploaded anywhere?</h3>
+    <p>
+      No. BillRemind runs entirely on your device and sends nothing anywhere.
+      See the <a href="privacy.html">Privacy Policy</a> for details.
+    </p>
+
+    <h3>How do I delete all my data?</h3>
+    <p>
+      <strong>Settings → Delete all data</strong>. This cannot be undone, so export a backup first if you need one.
+    </p>
+  </section>
+
+  <footer>
+    <a href="./">Hỗ trợ / Support</a>
+    <a href="privacy.html">Quyền riêng tư / Privacy</a>
+    <div style="margin-top:10px">© 2026 Vu The Dung</div>
+  </footer>
+
+</div>
+
+<script>
+  const buttons = document.querySelectorAll('.langs button');
+  const sections = document.querySelectorAll('[data-section]');
+  buttons.forEach(btn => btn.addEventListener('click', () => {
+    const lang = btn.dataset.lang;
+    buttons.forEach(b => b.setAttribute('aria-selected', String(b === btn)));
+    sections.forEach(s => { s.hidden = s.dataset.section !== lang; });
+    document.documentElement.lang = lang;
+  }));
+</script>
+</body>
+</html>

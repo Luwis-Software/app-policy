@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>BillRemind — Hỗ trợ / Support</title>
-<meta name="description" content="Trang hỗ trợ BillRemind — ứng dụng nhắc hóa đơn và subscription, hoạt động hoàn toàn offline.">
+<meta name="description" content="Trang hỗ trợ BillRemind — ứng dụng nhắc hóa đơn và subscription, dữ liệu lưu trên máy bạn.">
 <style>
 /* BillRemind site — palette matched to the app. */
 :root {
@@ -118,7 +118,7 @@ code {
   <!-- ============================ VIETNAMESE ============================ -->
   <section data-section="vi">
     <h1>Hỗ trợ</h1>
-    <p class="updated">BillRemind — nhắc hóa đơn &amp; subscription, hoạt động hoàn toàn offline.</p>
+    <p class="updated">BillRemind — nhắc hóa đơn &amp; subscription, dữ liệu nằm trên máy bạn.</p>
 
     <div class="card highlight">
       <strong>Cần giúp đỡ?</strong><br>
@@ -153,8 +153,17 @@ code {
 
     <h3>Dữ liệu của tôi có được tải lên mạng không?</h3>
     <p>
-      Không. BillRemind hoạt động hoàn toàn trên máy của bạn và không gửi dữ liệu đi đâu cả.
+      Không. Mọi khoản, ảnh hóa đơn và lịch sử thanh toán đều nằm trên máy bạn; app không có máy chủ
+      để gửi tới. Ứng dụng chỉ gọi mạng đúng một việc: hỏi tỷ giá USD→VND từ một dịch vụ công khai,
+      và chỉ khi bạn đang có khoản bằng ngoại tệ. Yêu cầu đó không mang theo dữ liệu gì của bạn.
       Xem thêm ở <a href="privacy.html">Chính sách quyền riêng tư</a>.
+    </p>
+
+    <h3>Tôi đổi ngôn ngữ hoặc đơn vị tiền hiển thị ở đâu?</h3>
+    <p>
+      <strong>Cài đặt → Hiển thị</strong> để chọn đơn vị tiền cho mọi con số tổng, và
+      <strong>Cài đặt → Ngôn ngữ</strong> để chọn tiếng Việt, English, hoặc theo ngôn ngữ máy.
+      Mỗi khoản vẫn giữ đúng đơn vị tiền bạn đã nhập — chỉ các con số tổng được quy đổi.
     </p>
 
     <h3>Xóa toàn bộ dữ liệu?</h3>
@@ -166,7 +175,7 @@ code {
   <!-- ============================== ENGLISH ============================== -->
   <section data-section="en" hidden>
     <h1>Support</h1>
-    <p class="updated">BillRemind — bill &amp; subscription reminders that work entirely offline.</p>
+    <p class="updated">BillRemind — bill &amp; subscription reminders, with your data kept on your device.</p>
 
     <div class="card highlight">
       <strong>Need help?</strong><br>
@@ -201,8 +210,17 @@ code {
 
     <h3>Is my data uploaded anywhere?</h3>
     <p>
-      No. BillRemind runs entirely on your device and sends nothing anywhere.
-      See the <a href="privacy.html">Privacy Policy</a> for details.
+      No. Your bills, photos and payment history stay on your device; there is no server for them to
+      go to. The app makes exactly one kind of network request: it asks a public service for the
+      USD→VND exchange rate, and only when you hold a bill in another currency. That request carries
+      none of your data. See the <a href="privacy.html">Privacy Policy</a> for details.
+    </p>
+
+    <h3>Where do I change the language or display currency?</h3>
+    <p>
+      <strong>Settings → Display</strong> chooses the currency every total is shown in, and
+      <strong>Settings → Language</strong> chooses Tiếng Việt, English, or whatever your phone uses.
+      Each bill keeps the currency you entered it in — only the totals are converted.
     </p>
 
     <h3>How do I delete all my data?</h3>

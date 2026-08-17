@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>BillRemind — Chính sách quyền riêng tư / Privacy Policy</title>
-<meta name="description" content="Chính sách quyền riêng tư của BillRemind. Ứng dụng không thu thập dữ liệu và không có máy chủ.">
+<meta name="description" content="Chính sách quyền riêng tư của BillRemind. Ứng dụng không thu thập dữ liệu, không có máy chủ, và chỉ gọi mạng để hỏi tỷ giá.">
 <style>
 /* BillRemind site — palette matched to the app. */
 :root {
@@ -118,20 +118,40 @@ code {
   <!-- ============================ VIETNAMESE ============================ -->
   <section data-section="vi">
     <h1>Chính sách quyền riêng tư</h1>
-    <p class="updated">Cập nhật lần cuối: 16/08/2026</p>
+    <p class="updated">Cập nhật lần cuối: 17/08/2026</p>
 
     <div class="card highlight">
       <strong>Tóm tắt:</strong> BillRemind không thu thập bất kỳ dữ liệu nào của bạn.
-      Ứng dụng không có máy chủ, không có tài khoản, và không gửi dữ liệu ra khỏi thiết bị.
+      Không có máy chủ, không có tài khoản, và không có thông tin nào của bạn rời khỏi thiết bị.
+      Ứng dụng chỉ gọi mạng đúng một việc — hỏi tỷ giá ngoại tệ — và yêu cầu đó không mang theo
+      dữ liệu gì của bạn (xem mục 2).
     </div>
 
     <h2>1. Dữ liệu chúng tôi thu thập</h2>
     <p>
       <strong>Không có.</strong> BillRemind không thu thập, không truyền và không lưu trữ dữ liệu cá nhân
-      của bạn trên bất kỳ máy chủ nào. Ứng dụng không chứa mã kết nối mạng cho dữ liệu người dùng.
+      của bạn trên bất kỳ máy chủ nào. Chúng tôi không vận hành máy chủ nào để ứng dụng gửi dữ liệu tới.
     </p>
 
-    <h2>2. Dữ liệu bạn tạo ra trong ứng dụng</h2>
+    <h2>2. Kết nối mạng duy nhất</h2>
+    <p>
+      Ứng dụng thực hiện đúng <strong>một</strong> loại yêu cầu mạng: hỏi tỷ giá USD→VND từ dịch vụ
+      công khai <code>open.er-api.com</code>, để những khoản bằng ngoại tệ có thể cộng chung vào
+      tổng tháng.
+    </p>
+    <ul>
+      <li>Yêu cầu này <strong>không kèm bất kỳ dữ liệu nào của bạn</strong> — không tên khoản,
+          không số tiền, không mã định danh thiết bị hay tài khoản. Nó chỉ đọc bảng tỷ giá công khai,
+          giống như mở trang web đó lên xem.</li>
+      <li>Chỉ xảy ra khi bạn <strong>đang có ít nhất một khoản bằng ngoại tệ</strong> và tỷ giá đang
+          lưu đã cũ hơn một ngày. Nếu mọi khoản của bạn đều bằng đồng, ứng dụng không bao giờ gọi mạng.</li>
+      <li>Bạn có thể tự nhập tỷ giá trong Cài đặt. Khi đó ứng dụng ngừng tự cập nhật, trừ khi chính bạn
+          bấm nút lấy tỷ giá mới.</li>
+      <li>Nếu máy không có mạng hoặc dịch vụ gặp sự cố, ứng dụng giữ nguyên tỷ giá đang có và
+          không báo lỗi.</li>
+    </ul>
+
+    <h2>3. Dữ liệu bạn tạo ra trong ứng dụng</h2>
     <p>Những thông tin bạn nhập được lưu <strong>chỉ trên thiết bị của bạn</strong>, bao gồm:</p>
     <ul>
       <li>Tên khoản cần trả, số tiền, ngày đến hạn, danh mục, chu kỳ</li>
@@ -144,7 +164,7 @@ code {
       Khi bạn gỡ cài đặt ứng dụng, dữ liệu sẽ bị xóa cùng.
     </p>
 
-    <h2>3. Quyền truy cập thiết bị</h2>
+    <h2>4. Quyền truy cập thiết bị</h2>
     <ul>
       <li><strong>Camera</strong> — chỉ khi bạn chủ động chụp ảnh hóa đơn. Ảnh được lưu trên máy, không tải lên đâu cả.</li>
       <li><strong>Thư viện ảnh</strong> — khi bạn chọn ảnh có sẵn. Ứng dụng chỉ nhận đúng ảnh bạn chọn.</li>
@@ -152,50 +172,50 @@ code {
       <li><strong>Face ID / Touch ID</strong> — chỉ để mở khóa ứng dụng nếu bạn bật tính năng này. Dữ liệu sinh trắc học do iOS quản lý; ứng dụng không bao giờ nhìn thấy nó.</li>
     </ul>
 
-    <h2>4. Nhận dạng chữ trên ảnh (OCR)</h2>
+    <h2>5. Nhận dạng chữ trên ảnh (OCR)</h2>
     <p>
       Việc đọc thông tin từ ảnh hóa đơn được xử lý <strong>hoàn toàn trên thiết bị</strong> bằng công nghệ
       có sẵn của hệ điều hành. Ảnh của bạn không được gửi tới bất kỳ máy chủ nào.
     </p>
 
-    <h2>5. Thống kê sử dụng</h2>
+    <h2>6. Thống kê sử dụng</h2>
     <p>
       Ứng dụng ghi lại một vài số liệu sử dụng ẩn danh (ví dụ: số lần mở app) và
       <strong>chỉ lưu trên máy của bạn</strong> để hiển thị lại cho chính bạn. Những số liệu này
       không bao giờ được gửi đi và không chứa tên, số tiền hay nội dung hóa đơn.
     </p>
 
-    <h2>6. Mua hàng trong ứng dụng</h2>
+    <h2>7. Mua hàng trong ứng dụng</h2>
     <p>
       BillRemind Pro được bán qua App Store. Giao dịch do <strong>Apple</strong> xử lý — chúng tôi
       không nhìn thấy và không lưu thông tin thanh toán của bạn. Việc Apple xử lý dữ liệu tuân theo
       chính sách quyền riêng tư của Apple.
     </p>
 
-    <h2>7. Sao lưu dữ liệu</h2>
+    <h2>8. Sao lưu dữ liệu</h2>
     <p>
       Khi bạn xuất file sao lưu, file đó được tạo trên máy và bạn toàn quyền quyết định gửi đi đâu.
       Nếu bạn lưu file lên dịch vụ đám mây, dữ liệu sẽ tuân theo chính sách của dịch vụ đó.
       Bạn có thể đặt mật khẩu để mã hóa file sao lưu (tính năng Pro).
     </p>
 
-    <h2>8. Chia sẻ với bên thứ ba</h2>
+    <h2>9. Chia sẻ với bên thứ ba</h2>
     <p>
       Không có. Ứng dụng không chứa quảng cáo, không có công cụ theo dõi, và không tích hợp
       thư viện phân tích của bên thứ ba nào.
     </p>
 
-    <h2>9. Trẻ em</h2>
+    <h2>10. Trẻ em</h2>
     <p>
       Ứng dụng không thu thập dữ liệu từ bất kỳ ai, kể cả trẻ em dưới 13 tuổi.
     </p>
 
-    <h2>10. Thay đổi chính sách</h2>
+    <h2>11. Thay đổi chính sách</h2>
     <p>
       Nếu chính sách này thay đổi, chúng tôi sẽ cập nhật trang này kèm ngày sửa đổi mới.
     </p>
 
-    <h2>11. Liên hệ</h2>
+    <h2>12. Liên hệ</h2>
     <p>
       Mọi thắc mắc xin gửi tới <a href="mailto:dzungvucs@gmail.com">dzungvucs@gmail.com</a>.
     </p>
@@ -204,20 +224,40 @@ code {
   <!-- ============================== ENGLISH ============================== -->
   <section data-section="en" hidden>
     <h1>Privacy Policy</h1>
-    <p class="updated">Last updated: 16 August 2026</p>
+    <p class="updated">Last updated: 17 August 2026</p>
 
     <div class="card highlight">
       <strong>In short:</strong> BillRemind collects no data about you.
-      There is no server, no account, and nothing leaves your device.
+      There is no server, no account, and nothing about you leaves your device.
+      The app makes exactly one kind of network request — asking for an exchange rate — and that
+      request carries none of your data (see section 2).
     </div>
 
     <h2>1. Data we collect</h2>
     <p>
       <strong>None.</strong> BillRemind does not collect, transmit, or store your personal data on any
-      server. The app contains no networking code for user data.
+      server. We do not run a server for the app to send anything to.
     </p>
 
-    <h2>2. Data you create in the app</h2>
+    <h2>2. The one network request</h2>
+    <p>
+      The app makes exactly <strong>one</strong> kind of network request: it asks the public service
+      <code>open.er-api.com</code> for the USD→VND exchange rate, so that bills in another currency can
+      be added into your monthly total.
+    </p>
+    <ul>
+      <li>The request carries <strong>none of your data</strong> — no bill names, no amounts, no device
+          or account identifier. It reads a public rate table, the same as opening that page in a browser.</li>
+      <li>It happens only when you <strong>actually hold a bill in another currency</strong> and the
+          stored rate is more than a day old. If every bill you have is in đồng, the app never goes
+          near the network.</li>
+      <li>You can type the rate in yourself in Settings. The app then stops updating it automatically
+          unless you tap to fetch a new one.</li>
+      <li>If you are offline or the service is unavailable, the app keeps the rate it already had and
+          says nothing.</li>
+    </ul>
+
+    <h2>3. Data you create in the app</h2>
     <p>What you enter is stored <strong>only on your device</strong>, including:</p>
     <ul>
       <li>Bill names, amounts, due dates, categories and billing cycles</li>
@@ -230,7 +270,7 @@ code {
       Deleting the app removes it.
     </p>
 
-    <h2>3. Device permissions</h2>
+    <h2>4. Device permissions</h2>
     <ul>
       <li><strong>Camera</strong> — only when you choose to photograph a bill. Photos stay on your device.</li>
       <li><strong>Photo library</strong> — when you pick an existing image. The app receives only the image you select.</li>
@@ -238,49 +278,49 @@ code {
       <li><strong>Face ID / Touch ID</strong> — only to unlock the app if you enable app lock. Biometric data is handled by iOS and is never visible to the app.</li>
     </ul>
 
-    <h2>4. Text recognition (OCR)</h2>
+    <h2>5. Text recognition (OCR)</h2>
     <p>
       Reading details from a bill photo happens <strong>entirely on your device</strong> using the operating
       system’s built-in capabilities. Your images are never sent to any server.
     </p>
 
-    <h2>5. Usage statistics</h2>
+    <h2>6. Usage statistics</h2>
     <p>
       The app records a few anonymous usage counts (for example, how often the app is opened) and
       keeps them <strong>only on your device</strong>, to show back to you. They are never transmitted and
       contain no names, amounts, or bill contents.
     </p>
 
-    <h2>6. In-app purchases</h2>
+    <h2>7. In-app purchases</h2>
     <p>
       BillRemind Pro is sold through the App Store. Payment is processed by <strong>Apple</strong> — we never
       see or store your payment information. Apple’s handling of that data is governed by Apple’s
       privacy policy.
     </p>
 
-    <h2>7. Backups</h2>
+    <h2>8. Backups</h2>
     <p>
       When you export a backup, the file is created on your device and you decide where it goes.
       If you store it in a cloud service, that data is then subject to that service’s policies.
       You can optionally encrypt the backup with a passphrase (a Pro feature).
     </p>
 
-    <h2>8. Third-party sharing</h2>
+    <h2>9. Third-party sharing</h2>
     <p>
       None. The app contains no advertising, no trackers, and no third-party analytics libraries.
     </p>
 
-    <h2>9. Children</h2>
+    <h2>10. Children</h2>
     <p>
       The app collects no data from anyone, including children under 13.
     </p>
 
-    <h2>10. Changes to this policy</h2>
+    <h2>11. Changes to this policy</h2>
     <p>
       If this policy changes, we will update this page and revise the date above.
     </p>
 
-    <h2>11. Contact</h2>
+    <h2>12. Contact</h2>
     <p>
       Questions? Email <a href="mailto:dzungvucs@gmail.com">dzungvucs@gmail.com</a>.
     </p>

@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quill — Support / Hỗ trợ</title>
+<meta name="description" content="Support for Quill, the offline transcription app. FAQs and contact.">
+<style>
+/* Quill site — palette matched to the app. */
+:root {
+  --primary: #4F46E5;
+  --primary-strong: #3730A3;
+  --bg: #F2F2F7;
+  --surface: #FFFFFF;
+  --text: #111114;
+  --muted: #6C6C70;
+  --border: #E3E3E8;
+  --pill-bg: #E8E7FB;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --primary: #6C6AF0;
+    --primary-strong: #A5A3F5;
+    --bg: #000000;
+    --surface: #1C1C1E;
+    --text: #F4F4F6;
+    --muted: #98989F;
+    --border: #2C2C2E;
+    --pill-bg: #26254A;
+  }
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  padding: 0 20px 72px;
+  background: var(--bg);
+  color: var(--text);
+  font: 17px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  -webkit-text-size-adjust: 100%;
+}
+
+.wrap { max-width: 720px; margin: 0 auto; }
+
+header { padding: 56px 0 12px; }
+
+.brand {
+  display: flex; align-items: center; gap: 14px;
+  font-size: 24px; font-weight: 700; color: var(--primary-strong);
+  text-decoration: none;
+}
+.brand .mark {
+  width: 44px; height: 44px; border-radius: 12px; flex: none;
+  background: var(--primary); color: #fff;
+  display: grid; place-items: center; font-size: 22px;
+}
+
+h1 { font-size: 32px; line-height: 1.25; margin: 28px 0 6px; }
+.tagline { color: var(--muted); margin: 0 0 12px; }
+
+.cta {
+  display: inline-block; margin: 10px 0 4px;
+  background: var(--primary); color: #fff; text-decoration: none;
+  font-weight: 600; padding: 12px 22px; border-radius: 999px;
+}
+
+section {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 8px 24px 20px;
+  margin: 20px 0;
+}
+
+h2 { font-size: 21px; margin: 20px 0 8px; }
+h3 { font-size: 17px; margin: 18px 0 4px; color: var(--primary-strong); }
+p, li { color: var(--text); }
+ul { padding-left: 22px; margin: 8px 0; }
+li { margin: 6px 0; }
+a { color: var(--primary); }
+hr.lang { border: none; border-top: 2px solid var(--border); margin: 40px 0 8px; }
+
+footer { color: var(--muted); font-size: 14px; padding-top: 12px; }
+footer a { color: var(--muted); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="brand" href="./index.html"><span class="mark">❝</span> Quill</a>
+    <h1>Support</h1>
+    <p class="tagline">Record. Transcribe. Summarize. Nothing leaves your phone. · <a href="#vi">Tiếng Việt bên dưới</a></p>
+    <a class="cta" href="mailto:dzungvucs@gmail.com?subject=Quill%20Support">Email support</a>
+    <p class="tagline">We usually reply within 2 business days.</p>
+  </header>
+
+  <section>
+    <h2>Frequently asked questions</h2>
+
+    <h3>Does Quill really work offline?</h3>
+    <p>Yes — completely. Try it: turn on Airplane Mode, record, and watch
+    the transcript appear. The only network activity the app can perform is
+    optional model downloads and the App Store purchase, listed in the app
+    under Settings → Network Activity.</p>
+
+    <h3>How do I get better transcription quality?</h3>
+    <p>Go to Settings → Models and download a larger model. <em>Balanced</em>
+    is the best pick for most phones. For Vietnamese, download the
+    <em>Vietnamese (PhoWhisper)</em> pack. Then open a recording → ⋯ →
+    Transcription Options → Re-transcribe.</p>
+
+    <h3>Why did my live transcript pause at 10:00?</h3>
+    <p>The free tier transcribes the first 10 minutes of each recording.
+    The audio itself keeps recording and is never cut off. Unlocking
+    Quill Pro transcribes the rest of any recording — no re-recording
+    needed.</p>
+
+    <h3>What does Quill Pro include?</h3>
+    <p>Unlimited transcription length and unlimited summaries. It's a
+    one-time purchase — no subscription, ever — and it's shared with your
+    family through Family Sharing.</p>
+
+    <h3>How do I restore my purchase on a new phone?</h3>
+    <p>Settings → Restore Purchase, signed in with the same Apple Account
+    (or a Family Sharing member's). It also works offline once restored.</p>
+
+    <h3>How do refunds work?</h3>
+    <p>Purchases are processed by Apple, so refunds go through Apple:
+    visit <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>
+    within 14 days. We're happy to help if anything goes wrong —
+    email us first if you're unsure.</p>
+
+    <h3>Where is my data stored? Can you recover it?</h3>
+    <p>Everything lives only on your iPhone, encrypted by iOS. We have no
+    server and no copy — so we cannot recover deleted recordings or
+    transfer them for you. Back up your iPhone normally (iCloud/Finder
+    backups include Quill's data), and use Export to keep copies of
+    important transcripts.</p>
+  </section>
+
+  <section>
+    <h2>Reporting a problem</h2>
+    <p>Email <a href="mailto:dzungvucs@gmail.com?subject=Quill%20Support">dzungvucs@gmail.com</a>
+    with your iPhone model, iOS version, and what happened. Screenshots
+    help. Since Quill sends no analytics or crash reports, your description
+    is genuinely how we find out something's wrong.</p>
+  </section>
+
+  <hr class="lang" id="vi">
+
+  <header>
+    <h1>Hỗ trợ</h1>
+    <p class="tagline">Ghi âm. Chép lời. Tóm tắt. Không gì rời khỏi điện thoại của bạn.</p>
+    <a class="cta" href="mailto:dzungvucs@gmail.com?subject=Quill%20-%20H%E1%BB%97%20tr%E1%BB%A3">Gửi email hỗ trợ</a>
+    <p class="tagline">Chúng tôi thường phản hồi trong 2 ngày làm việc.</p>
+  </header>
+
+  <section>
+    <h2>Câu hỏi thường gặp</h2>
+
+    <h3>Quill có thật sự hoạt động ngoại tuyến không?</h3>
+    <p>Có — hoàn toàn. Hãy thử: bật Chế độ máy bay, ghi âm, và xem bản chép
+    xuất hiện. Hoạt động mạng duy nhất của ứng dụng là tải mô hình (tuỳ
+    chọn) và giao dịch qua App Store, được liệt kê trong Cài đặt →
+    Hoạt động mạng.</p>
+
+    <h3>Làm sao để chép lời chính xác hơn?</h3>
+    <p>Vào Cài đặt → Mô hình và tải mô hình lớn hơn. <em>Cân bằng</em> là
+    lựa chọn tốt cho đa số máy. Với tiếng Việt, tải gói
+    <em>Tiếng Việt (PhoWhisper)</em>. Sau đó mở bản ghi → ⋯ →
+    Tuỳ chọn chép lời → Chép lại.</p>
+
+    <h3>Vì sao chép lời trực tiếp dừng ở phút 10:00?</h3>
+    <p>Gói miễn phí chép 10 phút đầu của mỗi bản ghi. Âm thanh vẫn tiếp tục
+    được ghi, không bao giờ bị cắt. Mở khoá Quill Pro sẽ chép phần còn lại
+    của mọi bản ghi — không cần ghi lại.</p>
+
+    <h3>Quill Pro gồm những gì?</h3>
+    <p>Chép lời không giới hạn độ dài và tóm tắt không giới hạn. Mua một
+    lần — không bao giờ thuê bao — và dùng chung với gia đình qua
+    Chia sẻ trong gia đình.</p>
+
+    <h3>Khôi phục giao dịch trên máy mới thế nào?</h3>
+    <p>Cài đặt → Khôi phục giao dịch, với cùng Tài khoản Apple (hoặc thành
+    viên trong nhóm Chia sẻ gia đình). Sau khi khôi phục, Pro hoạt động cả
+    khi ngoại tuyến.</p>
+
+    <h3>Hoàn tiền thế nào?</h3>
+    <p>Giao dịch do Apple xử lý, nên hoàn tiền qua Apple: truy cập
+    <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>
+    trong vòng 14 ngày. Nếu có gì trục trặc, cứ email cho chúng tôi trước.</p>
+
+    <h3>Dữ liệu của tôi lưu ở đâu? Có khôi phục được không?</h3>
+    <p>Mọi thứ chỉ nằm trên iPhone của bạn, được iOS mã hoá. Chúng tôi
+    không có máy chủ và không có bản sao — nên không thể khôi phục bản ghi
+    đã xoá. Hãy sao lưu iPhone như bình thường (bản sao lưu iCloud/Finder
+    có bao gồm dữ liệu Quill), và dùng Xuất để giữ bản sao các bản chép
+    quan trọng.</p>
+  </section>
+
+  <section>
+    <h2>Báo lỗi</h2>
+    <p>Email <a href="mailto:dzungvucs@gmail.com?subject=Quill%20-%20B%C3%A1o%20l%E1%BB%97i">dzungvucs@gmail.com</a>
+    kèm dòng máy iPhone, phiên bản iOS và điều đã xảy ra. Ảnh chụp màn hình
+    rất hữu ích. Vì Quill không gửi phân tích dữ liệu hay báo cáo sự cố,
+    mô tả của bạn thật sự là cách duy nhất chúng tôi biết có lỗi.</p>
+  </section>
+
+  <footer>© 2026 Luwis Soft · <a href="./privacy.html">Privacy Policy / Chính sách quyền riêng tư</a></footer>
+</div>
+</body>
+</html>

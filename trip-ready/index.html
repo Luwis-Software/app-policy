@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TripReady — Support / Hỗ trợ</title>
+<meta name="description" content="Support for TripReady, the offline travel readiness kit. FAQs and contact.">
+<style>
+/* TripReady site — palette matched to the app. */
+:root {
+  --primary: #006B5C;
+  --primary-strong: #004A40;
+  --bg: #FAF9F6;
+  --surface: #FFFFFF;
+  --text: #1B2B4B;
+  --muted: #5E6B87;
+  --border: #E4E7EE;
+  --pill-bg: #E0F7F3;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --primary: #4DD9C0;
+    --primary-strong: #7FE6D4;
+    --bg: #10162A;
+    --surface: #1B2338;
+    --text: #F2F5FA;
+    --muted: #A3B0CA;
+    --border: #38445E;
+    --pill-bg: #15493F;
+  }
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  padding: 0 20px 72px;
+  background: var(--bg);
+  color: var(--text);
+  font: 17px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  -webkit-text-size-adjust: 100%;
+}
+
+.wrap { max-width: 720px; margin: 0 auto; }
+
+header { padding: 56px 0 12px; }
+
+.brand {
+  display: flex; align-items: center; gap: 14px;
+  font-size: 24px; font-weight: 700; color: var(--primary-strong);
+  text-decoration: none;
+}
+.brand .mark {
+  width: 44px; height: 44px; border-radius: 12px; flex: none;
+  background: var(--primary); color: #fff;
+  display: grid; place-items: center; font-size: 22px;
+}
+
+h1 { font-size: 32px; line-height: 1.25; margin: 28px 0 6px; }
+.tagline { color: var(--muted); margin: 0 0 12px; }
+
+.cta {
+  display: inline-block; margin: 10px 0 4px;
+  background: var(--primary); color: #fff; text-decoration: none;
+  font-weight: 600; padding: 12px 22px; border-radius: 999px;
+}
+
+section {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 8px 24px 20px;
+  margin: 20px 0;
+}
+
+h2 { font-size: 21px; margin: 20px 0 8px; }
+h3 { font-size: 17px; margin: 18px 0 4px; color: var(--primary-strong); }
+p, li { color: var(--text); }
+ul { padding-left: 22px; margin: 8px 0; }
+li { margin: 6px 0; }
+a { color: var(--primary); }
+hr.lang { border: none; border-top: 2px solid var(--border); margin: 40px 0 8px; }
+
+footer { color: var(--muted); font-size: 14px; padding-top: 12px; }
+footer a { color: var(--muted); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="brand" href="./index.html"><span class="mark">✓</span> TripReady</a>
+    <h1>Support</h1>
+    <p class="tagline">Prepare. Protect. Recover. Nothing leaves your phone. · <a href="#vi">Tiếng Việt bên dưới</a></p>
+    <a class="cta" href="mailto:dzungvucs@gmail.com?subject=TripReady%20Support">Email support</a>
+    <p class="tagline">We usually reply within 2 business days.</p>
+  </header>
+
+  <section>
+    <h2>Frequently asked questions</h2>
+
+    <h3>Does TripReady really work offline?</h3>
+    <p>Yes — completely, from the first launch. Try it: turn on Airplane
+    Mode, create a trip, open an emergency card. The app makes no network
+    connections at all. On Android it is built without the internet
+    permission, so it cannot connect even if it wanted to.</p>
+
+    <h3>Where is my data stored? Can you recover it?</h3>
+    <p>Everything lives only on your phone, encrypted by iOS or Android.
+    We have no server, no account, and no copy — so we cannot recover a
+    deleted trip or transfer your saved details for you. Back up your
+    phone normally (iCloud, Google, or Finder backups include TripReady's
+    data).</p>
+
+    <h3>What does sharing actually send?</h3>
+    <p>Exactly what the preview shows before you confirm, and nothing
+    else. A share never includes passport numbers, private notes, contacts,
+    or document photos. That is not a setting — the part of the app that
+    builds a share cannot be handed those things at all.</p>
+
+    <h3>Is the emergency guidance specific to my destination?</h3>
+    <p>No, by design. The cards give calm, general steps — lost passport,
+    stolen wallet, medical emergency — and show your own saved contact and
+    insurance details inline. They do not contain local phone numbers or
+    legal advice, because a wrong number in an emergency is worse than
+    none. Always contact local emergency services and your embassy.</p>
+
+    <h3>Can I have more than one trip?</h3>
+    <p>The free version keeps one active trip at a time. Archive it to
+    start another; archived trips stay listed and can be restored. A
+    one-time Pro purchase for unlimited trips is planned for a later
+    version.</p>
+
+    <h3>What if the app lock can no longer unlock?</h3>
+    <p>The lock uses your phone's biometrics or passcode. If your phone
+    can no longer authenticate — say the passcode was removed — the lock
+    turns itself off rather than locking you out of your own details.
+    Settings stay reachable from the lock screen for the same reason.</p>
+  </section>
+
+  <section>
+    <h2>Reporting a problem</h2>
+    <p>Email <a href="mailto:dzungvucs@gmail.com?subject=TripReady%20Support">dzungvucs@gmail.com</a>
+    with your phone model, OS version, and what happened. Screenshots
+    help. Since TripReady sends no analytics or crash reports, your
+    description is genuinely how we find out something's wrong.</p>
+  </section>
+
+  <hr class="lang" id="vi">
+
+  <header>
+    <h1>Hỗ trợ</h1>
+    <p class="tagline">Chuẩn bị. Bảo vệ. Ứng phó. Không gì rời khỏi điện thoại của bạn.</p>
+    <a class="cta" href="mailto:dzungvucs@gmail.com?subject=TripReady%20-%20H%E1%BB%97%20tr%E1%BB%A3">Gửi email hỗ trợ</a>
+    <p class="tagline">Chúng tôi thường phản hồi trong 2 ngày làm việc.</p>
+  </header>
+
+  <section>
+    <h2>Câu hỏi thường gặp</h2>
+
+    <h3>TripReady có thật sự hoạt động ngoại tuyến không?</h3>
+    <p>Có — hoàn toàn, ngay từ lần mở đầu tiên. Hãy thử: bật Chế độ máy
+    bay, tạo một chuyến đi, mở một thẻ khẩn cấp. Ứng dụng không thực hiện
+    bất kỳ kết nối mạng nào. Trên Android, ứng dụng được xây dựng không có
+    quyền truy cập internet, nên dù muốn cũng không thể kết nối.</p>
+
+    <h3>Dữ liệu của tôi lưu ở đâu? Có khôi phục được không?</h3>
+    <p>Mọi thứ chỉ nằm trên điện thoại của bạn, được iOS hoặc Android mã
+    hoá. Chúng tôi không có máy chủ, không có tài khoản và không có bản sao
+    — nên không thể khôi phục chuyến đi đã xoá hay chuyển thông tin đã lưu
+    thay bạn. Hãy sao lưu điện thoại như bình thường (bản sao lưu iCloud,
+    Google hoặc Finder có bao gồm dữ liệu TripReady).</p>
+
+    <h3>Chia sẻ thực sự gửi đi những gì?</h3>
+    <p>Đúng những gì bản xem trước hiển thị trước khi bạn xác nhận, không
+    hơn. Một lượt chia sẻ không bao giờ chứa số hộ chiếu, ghi chú riêng tư,
+    danh bạ hay ảnh giấy tờ. Đây không phải là một tuỳ chọn — phần ứng
+    dụng tạo nội dung chia sẻ hoàn toàn không thể nhận những thứ đó.</p>
+
+    <h3>Hướng dẫn khẩn cấp có theo từng quốc gia không?</h3>
+    <p>Không, đó là chủ ý. Các thẻ đưa ra những bước chung, bình tĩnh —
+    mất hộ chiếu, bị trộm ví, cấp cứu y tế — và hiển thị ngay thông tin
+    liên hệ và bảo hiểm bạn đã lưu. Thẻ không chứa số điện thoại địa phương
+    hay tư vấn pháp lý, vì một số sai trong tình huống khẩn cấp còn tệ hơn
+    không có. Hãy luôn liên hệ dịch vụ khẩn cấp địa phương và đại sứ quán
+    của bạn.</p>
+
+    <h3>Tôi có thể có nhiều hơn một chuyến đi không?</h3>
+    <p>Bản miễn phí giữ một chuyến đi đang hoạt động tại một thời điểm. Lưu
+    trữ chuyến đó để bắt đầu chuyến khác; chuyến đã lưu trữ vẫn hiển thị
+    và có thể khôi phục. Gói Pro mua một lần cho số chuyến không giới hạn
+    dự kiến có trong phiên bản sau.</p>
+
+    <h3>Nếu khoá ứng dụng không mở được nữa thì sao?</h3>
+    <p>Khoá dùng sinh trắc học hoặc mật mã của điện thoại. Nếu điện thoại
+    không còn xác thực được — chẳng hạn mật mã đã bị gỡ — khoá sẽ tự tắt
+    thay vì chặn bạn khỏi chính thông tin của mình. Cài đặt vẫn truy cập
+    được từ màn hình khoá cũng vì lý do đó.</p>
+  </section>
+
+  <section>
+    <h2>Báo lỗi</h2>
+    <p>Email <a href="mailto:dzungvucs@gmail.com?subject=TripReady%20-%20B%C3%A1o%20l%E1%BB%97i">dzungvucs@gmail.com</a>
+    kèm dòng máy, phiên bản hệ điều hành và điều đã xảy ra. Ảnh chụp màn
+    hình rất hữu ích. Vì TripReady không gửi phân tích dữ liệu hay báo cáo
+    sự cố, mô tả của bạn thật sự là cách duy nhất chúng tôi biết có lỗi.</p>
+  </section>
+
+  <footer>© 2026 Luwis Soft · <a href="./privacy.html">Privacy Policy / Chính sách quyền riêng tư</a></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="vi" data-lang="vi"
+  data-title-vi="Mixspeak — Nói tiếng Việt chen tiếng Anh, chữ hiện đúng chỗ bạn gõ"
+  data-title-en="Mixspeak — Speak Vietnamese and English, text lands where you type"
+  data-description-vi="Mixspeak cho Mac: nói tiếng Việt chen thuật ngữ tiếng Anh, chữ đúng chính tả hiện ngay ô bạn đang nhập ở bất kỳ app nào. Chạy hoàn toàn trên máy."
+  data-description-en="Mixspeak for Mac: speak Vietnamese mixed with English terms and correctly spelled text appears in the field you are typing in, in any app. Runs entirely on your Mac.">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mixspeak — Nói tiếng Việt chen tiếng Anh, chữ hiện đúng chỗ bạn gõ</title>
+<meta name="description" content="Mixspeak cho Mac: nói tiếng Việt chen thuật ngữ tiếng Anh, chữ đúng chính tả hiện ngay ô bạn đang nhập ở bất kỳ app nào. Chạy hoàn toàn trên máy.">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<link rel="icon" type="image/png" sizes="64x64" href="assets/favicon-64.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Mixspeak">
+<meta property="og:title" content="Mixspeak — Nói như bạn vẫn nói. Chữ hiện đúng chỗ bạn gõ.">
+<meta property="og:description" content="Gõ bằng giọng nói cho Mac: tiếng Việt chen thuật ngữ tiếng Anh, chèn thẳng vào ô đang nhập, chạy hoàn toàn trên máy.">
+<meta property="og:url" content="https://luwis-software.github.io/app-policy/mixspeak/">
+<meta property="og:image" content="https://luwis-software.github.io/app-policy/mixspeak/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="assets/icon-256.png" alt="" width="28" height="28">Mixspeak</a>
+    <span class="spacer"></span>
+    <div class="lang-switch" role="group" aria-label="Ngôn ngữ / Language">
+      <button type="button" data-set-lang="vi" aria-pressed="true">VI</button>
+      <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
+    </div>
+    <a class="button small get" href="#install"><span lang="vi">Tải về</span><span lang="en">Download</span></a>
+  </div>
+</header>
+
+<main>
+
+<!-- Hero -->
+<section class="hero">
+  <div class="wrap">
+    <img class="hero-icon" src="assets/icon-256.png" alt="" width="112" height="112">
+    <div class="badge"><span lang="vi">Bản thử nghiệm 0.1</span><span lang="en">Preview 0.1</span></div>
+    <h1>
+      <span lang="vi">Nói như bạn vẫn nói. <span class="grad">Chữ hiện đúng chỗ bạn gõ.</span></span>
+      <span lang="en">Talk the way you talk. <span class="grad">Text lands where you type.</span></span>
+    </h1>
+    <p class="lede">
+      <span lang="vi">Mixspeak là app nhỏ trên thanh menu của Mac. Bạn nói tiếng Việt chen thuật ngữ tiếng Anh, chữ đúng chính tả hiện ngay ô đang nhập — trong Zalo, Telegram, trình duyệt hay bất kỳ app nào. Tất cả chạy trên máy của bạn.</span>
+      <span lang="en">Mixspeak is a small menu bar app for your Mac. Speak Vietnamese with English terms mixed in, and correctly spelled text appears in the field you are typing in — Zalo, Telegram, your browser, any app. It all runs on your Mac.</span>
+    </p>
+    <div class="cta">
+      <a class="button" href="download/Mixspeak.dmg" download>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 19h16"/></svg>
+        <span lang="vi">Tải Mixspeak cho Mac</span><span lang="en">Download Mixspeak for Mac</span>
+      </a>
+      <div class="meta" data-version-line>
+        <span lang="vi">Phiên bản 0.1.0 · 4,1 MB · macOS 26 trở lên · chip Apple</span>
+        <span lang="en">Version 0.1.0 · 4.1 MB · macOS 26 or later · Apple silicon</span>
+      </div>
+    </div>
+
+    <!-- Animated demo: what one lượt looks like -->
+    <div class="stage" aria-hidden="true">
+      <div class="window">
+        <div class="window-bar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="window-title">Chat</span></div>
+        <div class="chat" data-chat>
+          <div class="bubble in">Bản fix hôm qua xong chưa em?</div>
+        </div>
+        <div class="composer"><span class="typed" data-typed></span><span class="caret"></span><span class="placeholder" data-placeholder><span lang="vi">Nhập tin nhắn…</span><span lang="en">Message…</span></span></div>
+      </div>
+      <div class="keys" data-keys><kbd>⌘</kbd><kbd>⇧</kbd><kbd>↩</kbd></div>
+      <div class="pill" data-pill data-show="listening">
+        <span data-state="listening"><span class="rec"></span><span class="wave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span class="chip">VI+EN</span><span class="clock" data-clock>0:00</span></span>
+        <span data-state="processing"><span class="spinner"></span><span lang="vi">Đang xử lý</span><span lang="en">Processing</span></span>
+        <span data-state="inserted"><span class="check">✓</span><span lang="vi">Đã chèn</span><span lang="en">Inserted</span></span>
+      </div>
+    </div>
+    <p class="sr-only">
+      <span lang="vi">Minh hoạ: bấm ⌘ ⇧ ↩, nói "Anh deploy bản fix lên staging giúp em nhé", bấm lại, và câu đó hiện trong ô nhắn tin.</span>
+      <span lang="en">Illustration: press ⌘ ⇧ ↩, say "Anh deploy bản fix lên staging giúp em nhé", press again, and the sentence appears in the message box.</span>
+    </p>
+  </div>
+</section>
+
+<!-- Why -->
+<section class="soft" id="why">
+  <div class="wrap">
+    <p class="eyebrow"><span lang="vi">Vì sao Mixspeak</span><span lang="en">Why Mixspeak</span></p>
+    <h2><span lang="vi">Viết cho cách dân IT nói chuyện.</span><span lang="en">Made for the way people in tech talk.</span></h2>
+    <p class="section-lede"><span lang="vi">Câu tiếng Việt có "deploy", "pull request", "sprint" ở giữa là chuyện thường ngày. Mixspeak hiểu điều đó.</span><span lang="en">A Vietnamese sentence with "deploy", "pull request" or "sprint" in the middle is everyday talk. Mixspeak gets it.</span></p>
+    <div class="cards">
+      <article class="card reveal">
+        <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h9M8.5 3v2m2.5 0c-.8 4-3.7 7-7 8m2.5-4.5c1 2 3 3.5 5.5 4"/><path d="m13 21 4-9 4 9m-1.5-3h-5"/></svg></span>
+        <h3><span lang="vi">Hiểu câu trộn Việt – Anh</span><span lang="en">Understands mixed Vietnamese and English</span></h3>
+        <p><span lang="vi">Thuật ngữ tiếng Anh giữ nguyên, tiếng Việt đúng dấu, có dấu câu và viết hoa đầu câu. Thêm tên dự án, công cụ của bạn vào từ điển riêng để viết đúng hơn nữa.</span><span lang="en">English terms stay English, Vietnamese keeps its tones, with punctuation and capitals. Add your own project and tool names to a personal dictionary for even better spelling.</span></p>
+      </article>
+      <article class="card reveal">
+        <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="3"/><path d="M8 10v4m3-4h2"/></svg></span>
+        <h3><span lang="vi">Chữ vào đúng ô đang gõ</span><span lang="en">Text goes where you are typing</span></h3>
+        <p><span lang="vi">Không copy-paste. Chữ được chèn thẳng vào ô bạn đang nhập: Zalo, Telegram, FPT Chat, Chrome, Outlook trên web… Nếu app không nhận, chữ nằm sẵn trong bộ nhớ copy — không bao giờ mất.</span><span lang="en">No copy and paste. Text is inserted right into the field you are in: Zalo, Telegram, FPT Chat, Chrome, Outlook on the web… If an app won't take it, the text waits on the clipboard — never lost.</span></p>
+      </article>
+      <article class="card reveal">
+        <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="11" rx="2"/><path d="M2 19h20M10 11l1.5 1.5L15 9"/></svg></span>
+        <h3><span lang="vi">Chạy hoàn toàn trên Mac</span><span lang="en">Runs entirely on your Mac</span></h3>
+        <p><span lang="vi">Giọng nói được nhận diện ngay trên máy, không gửi đi đâu và không lưu lại. Chỉ cần internet một lần, để tải dữ liệu nhận diện.</span><span lang="en">Your voice is recognised right on the Mac, never sent anywhere and never kept. You only need the internet once, to download the recognition data.</span></p>
+      </article>
+      <article class="card reveal">
+        <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="10" rx="2"/><path d="M7 11h.01M11 11h.01M15 11h.01M8 14h8"/></svg></span>
+        <h3><span lang="vi">Một phím là đủ</span><span lang="en">One shortcut does it</span></h3>
+        <p><span lang="vi">Bấm ⌘ ⇧ ↩ để bắt đầu nói, bấm lần nữa để chèn, Esc để huỷ. Muốn phím khác thì đổi trong Cài đặt.</span><span lang="en">Press ⌘ ⇧ ↩ to start talking, again to insert, Esc to cancel. Prefer other keys? Change them in Settings.</span></p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- How -->
+<section id="how">
+  <div class="wrap">
+    <p class="eyebrow"><span lang="vi">Cách dùng</span><span lang="en">How it works</span></p>
+    <h2><span lang="vi">Ba bước, không rời bàn phím.</span><span lang="en">Three steps, hands barely on the keys.</span></h2>
+    <p class="section-lede"><span lang="vi">Mixspeak nằm yên trên thanh menu cho tới khi bạn cần.</span><span lang="en">Mixspeak waits quietly in the menu bar until you need it.</span></p>
+    <div class="steps">
+      <div class="step reveal">
+        <h3><span lang="vi">Đặt con trỏ vào ô cần nhập</span><span lang="en">Put the cursor where text should go</span></h3>
+        <p><span lang="vi">Ô chat, email, thanh tìm kiếm — ở bất kỳ app nào.</span><span lang="en">A chat box, an email, a search bar — in any app.</span></p>
+      </div>
+      <div class="step reveal">
+        <h3><span lang="vi">Bấm <kbd>⌘</kbd><kbd>⇧</kbd><kbd>↩</kbd> và nói</span><span lang="en">Press <kbd>⌘</kbd><kbd>⇧</kbd><kbd>↩</kbd> and talk</span></h3>
+        <p><span lang="vi">Ô nhỏ ở cạnh dưới màn hình cho biết Mixspeak đang nghe. Con trỏ vẫn ở nguyên chỗ cũ.</span><span lang="en">A small pill at the bottom of the screen shows Mixspeak is listening. Your cursor stays put.</span></p>
+      </div>
+      <div class="step reveal">
+        <h3><span lang="vi">Bấm lần nữa — chữ hiện ngay</span><span lang="en">Press again — the text is in</span></h3>
+        <p><span lang="vi">Thường chỉ khoảng một giây. Lỡ nói sai? Chọn "Nói lại" trên menu.</span><span lang="en">Usually about a second. Said it wrong? Choose "Nói lại" (say it again) in the menu.</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Small features -->
+<section class="soft" id="features">
+  <div class="wrap">
+    <p class="eyebrow"><span lang="vi">Những điều nhỏ</span><span lang="en">The little things</span></p>
+    <h2><span lang="vi">Nghĩ sẵn cho những lúc trục trặc.</span><span lang="en">Thought through for when things go wrong.</span></h2>
+    <p class="section-lede"><span lang="vi">Để bạn không phải nghĩ.</span><span lang="en">So you don't have to.</span></p>
+    <div class="features">
+      <div class="feature reveal">
+        <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z"/><path d="M5 17a3 3 0 0 1 3-3h11"/></svg></span>
+        <div><h3><span lang="vi">Từ điển riêng</span><span lang="en">Personal dictionary</span></h3><p><span lang="vi">Tên dự án, công cụ, từ viết tắt nội bộ — viết đúng như bạn muốn, kể cả chữ hoa.</span><span lang="en">Project names, tools, in-house acronyms — spelled your way, capitals included.</span></p></div>
+      </div>
+      <div class="feature reveal">
+        <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.3-5.6L4 8.7"/><path d="M4 4v4.7h4.7"/></svg></span>
+        <div><h3><span lang="vi">Nói lại</span><span lang="en">Say it again</span></h3><p><span lang="vi">Gỡ lượt vừa chèn và nghe lại ngay. Nếu bạn đã gõ thêm, Mixspeak không đụng vào chữ của bạn.</span><span lang="en">Takes the last insert back out and listens again. If you have typed since, your text is left alone.</span></p></div>
+      </div>
+      <div class="feature reveal">
+        <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.5 3.8 5.5 3.8 9s-1.3 6.5-3.8 9c-2.5-2.5-3.8-5.5-3.8-9S9.5 5.5 12 3z"/></svg></span>
+        <div><h3><span lang="vi">Ba chế độ ngôn ngữ</span><span lang="en">Three language modes</span></h3><p><span lang="vi">Việt + Anh, chỉ tiếng Việt, hoặc chỉ tiếng Anh — đổi trên thanh menu.</span><span lang="en">Vietnamese + English, Vietnamese only, or English only — switch from the menu bar.</span></p></div>
+      </div>
+      <div class="feature reveal">
+        <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="10" rx="2"/><path d="M7 11h.01M11 11h.01M15 11h.01M8 14h8"/></svg></span>
+        <div><h3><span lang="vi">Phím tắt của bạn</span><span lang="en">Your shortcuts</span></h3><p><span lang="vi">Gán phím cho bắt đầu, huỷ, nói lại, đổi chế độ. Mixspeak báo khi phím trùng với macOS.</span><span lang="en">Set keys for start, cancel, say-again and mode. Mixspeak warns you when macOS already uses them.</span></p></div>
+      </div>
+      <div class="feature reveal">
+        <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5M9 2h6"/></svg></span>
+        <div><h3><span lang="vi">Tự dừng khi bạn quên</span><span lang="en">Stops when you forget</span></h3><p><span lang="vi">Im lặng một phút, hoặc nói đủ 3 phút (có đếm ngược), lượt nói tự kết thúc và chèn chữ.</span><span lang="en">After a minute of silence, or at 3 minutes (with a countdown), the take ends on its own and the text goes in.</span></p></div>
+      </div>
+      <div class="feature reveal">
+        <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></span>
+        <div><h3><span lang="vi">Micro theo ý bạn</span><span lang="en">Any microphone</span></h3><p><span lang="vi">Theo micro của hệ thống hoặc micro bạn chọn. Rút micro giữa chừng vẫn giữ phần đã nói.</span><span lang="en">Follow the system microphone or pick one. Unplug it mid-sentence and what you said is kept.</span></p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Privacy -->
+<section class="privacy-band" id="privacy">
+  <div class="wrap">
+    <p class="eyebrow"><span lang="vi">Riêng tư</span><span lang="en">Privacy</span></p>
+    <p class="big"><span lang="vi">Giọng nói của bạn không rời khỏi máy.</span><span lang="en">Your voice never leaves your Mac.</span></p>
+    <ul class="checks">
+      <li class="reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span><span lang="vi">Âm thanh chỉ được xử lý trong bộ nhớ và xoá ngay sau mỗi lượt nói — không bao giờ ghi ra ổ đĩa.</span><span lang="en">Audio is only processed in memory and dropped right after each take — never written to disk.</span></span></li>
+      <li class="reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span><span lang="vi">Kết nối mạng duy nhất là tải dữ liệu nhận diện (khoảng 1,6 GB) lúc cài đặt.</span><span lang="en">The only network connection is downloading the recognition data (about 1.6 GB) during setup.</span></span></li>
+      <li class="reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span><span lang="vi">Không tài khoản, không quảng cáo, không thu thập thống kê. Trang web này cũng không theo dõi bạn.</span><span lang="en">No account, no ads, no analytics. This website doesn't track you either.</span></span></li>
+    </ul>
+    <a href="privacy.html"><span lang="vi">Đọc chính sách quyền riêng tư →</span><span lang="en">Read the privacy policy →</span></a>
+  </div>
+</section>
+
+<!-- Requirements & install -->
+<section class="soft" id="install">
+  <div class="wrap">
+    <p class="eyebrow"><span lang="vi">Cài đặt</span><span lang="en">Install</span></p>
+    <h2><span lang="vi">Sẵn sàng trong vài phút.</span><span lang="en">Ready in a few minutes.</span></h2>
+    <p class="section-lede"><span lang="vi">Bản cài đặt đã được Apple kiểm tra (notarized), mở là chạy.</span><span lang="en">The installer is notarized by Apple, so it opens without warnings.</span></p>
+    <div class="install">
+      <div class="panel reveal">
+        <h3><span lang="vi">Bạn cần</span><span lang="en">You need</span></h3>
+        <ul>
+          <li><span lang="vi"><strong>Mac chip Apple</strong> (M1 trở lên)</span><span lang="en"><strong>A Mac with Apple silicon</strong> (M1 or later)</span></li>
+          <li><span lang="vi"><strong>macOS 26</strong> trở lên</span><span lang="en"><strong>macOS 26</strong> or later</span></li>
+          <li><span lang="vi">Khoảng <strong>2 GB</strong> dung lượng trống</span><span lang="en">About <strong>2 GB</strong> of free space</span></li>
+          <li><span lang="vi">Một micro — micro có sẵn trên Mac hay micro rời đều được</span><span lang="en">A microphone — built in or external</span></li>
+        </ul>
+      </div>
+      <div class="panel reveal">
+        <h3><span lang="vi">Các bước</span><span lang="en">Steps</span></h3>
+        <ol>
+          <li><span lang="vi">Tải <strong>Mixspeak.dmg</strong> và mở file.</span><span lang="en">Download <strong>Mixspeak.dmg</strong> and open it.</span></li>
+          <li><span lang="vi">Kéo <strong>Mixspeak</strong> vào thư mục <strong>Applications</strong>.</span><span lang="en">Drag <strong>Mixspeak</strong> into <strong>Applications</strong>.</span></li>
+          <li><span lang="vi">Mở Mixspeak. Cửa sổ thiết lập xin quyền <strong>micro</strong> và <strong>Trợ năng</strong> (để chèn chữ vào app khác), rồi tải dữ liệu nhận diện.</span><span lang="en">Open Mixspeak. The setup window asks for the <strong>microphone</strong> and <strong>Accessibility</strong> (to type into other apps), then downloads the recognition data.</span></li>
+          <li><span lang="vi">Nói thử một câu — xong.</span><span lang="en">Try a sentence — done.</span></li>
+        </ol>
+      </div>
+    </div>
+    <div class="install-cta">
+      <a class="button" href="download/Mixspeak.dmg" download>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 19h16"/></svg>
+        <span lang="vi">Tải Mixspeak cho Mac</span><span lang="en">Download Mixspeak for Mac</span>
+      </a>
+      <div class="meta" data-version-line>
+        <span lang="vi">Phiên bản 0.1.0 · 4,1 MB · macOS 26 trở lên · chip Apple</span>
+        <span lang="en">Version 0.1.0 · 4.1 MB · macOS 26 or later · Apple silicon</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="wrap">
+    <p class="eyebrow"><span lang="vi">Câu hỏi thường gặp</span><span lang="en">Questions</span></p>
+    <h2><span lang="vi">Bạn có thể đang thắc mắc.</span><span lang="en">You might be wondering.</span></h2>
+    <div class="faq">
+      <details>
+        <summary><span lang="vi">Có cần internet không?</span><span lang="en">Do I need the internet?</span></summary>
+        <p><span lang="vi">Chỉ lần đầu, để tải dữ liệu nhận diện (khoảng 1,6 GB). Sau đó Mixspeak chạy hoàn toàn không cần mạng.</span><span lang="en">Only once, to download the recognition data (about 1.6 GB). After that Mixspeak works fully offline.</span></p>
+      </details>
+      <details>
+        <summary><span lang="vi">Mixspeak có lưu giọng nói của tôi không?</span><span lang="en">Does Mixspeak keep my voice?</span></summary>
+        <p><span lang="vi">Không. Âm thanh chỉ nằm trong bộ nhớ trong lúc nói, được nhận diện ngay trên máy và xoá ngay sau đó — kể cả khi bạn huỷ, khi có lỗi hay khi tắt app giữa chừng. Không có gì được gửi lên mạng.</span><span lang="en">No. Audio only lives in memory while you speak, is recognised on the Mac and dropped right after — also when you cancel, when something fails, or if you quit mid-sentence. Nothing is sent anywhere.</span></p>
+      </details>
+      <details>
+        <summary><span lang="vi">Vì sao Mixspeak cần quyền Trợ năng?</span><span lang="en">Why does Mixspeak need Accessibility access?</span></summary>
+        <p><span lang="vi">macOS chỉ cho app có quyền này nghe phím tắt ở mọi nơi, biết ô nào đang được chọn và chèn chữ vào đó. Mixspeak chỉ xem vị trí con trỏ, độ dài ô và ký tự ngay trước con trỏ (để thêm khoảng trắng cho đúng) — không đọc hay lưu những gì bạn viết.</span><span lang="en">macOS only lets apps with this permission hear a shortcut everywhere, see which field is selected and type into it. Mixspeak only looks at the cursor position, the field's length and the character just before the cursor (to add a space where needed) — it doesn't read or keep what you write.</span></p>
+      </details>
+      <details>
+        <summary><span lang="vi">Dùng được với những app nào?</span><span lang="en">Which apps does it work with?</span></summary>
+        <p><span lang="vi">Hầu hết app có ô nhập chữ: Zalo, Telegram, FPT Chat, Slack, Chrome, Safari, Outlook trên web, Ghi chú… App nào không nhận chữ, Mixspeak chép vào bộ nhớ copy để bạn bấm ⌘V.</span><span lang="en">Most apps with a text field: Zalo, Telegram, FPT Chat, Slack, Chrome, Safari, Outlook on the web, Notes… If an app won't take the text, Mixspeak puts it on the clipboard for ⌘V.</span></p>
+      </details>
+      <details>
+        <summary><span lang="vi">Mac chip Intel có dùng được không?</span><span lang="en">Does it run on Intel Macs?</span></summary>
+        <p><span lang="vi">Chưa. Nhận diện giọng nói ngay trên máy cần sức mạnh của chip Apple (M1 trở lên) và macOS 26.</span><span lang="en">Not yet. On-device speech recognition needs Apple silicon (M1 or later) and macOS 26.</span></p>
+      </details>
+      <details>
+        <summary><span lang="vi">Gỡ Mixspeak thế nào?</span><span lang="en">How do I uninstall Mixspeak?</span></summary>
+        <p><span lang="vi">Thoát Mixspeak từ thanh menu, kéo Mixspeak trong Applications vào Thùng rác, rồi xoá thư mục dữ liệu nhận diện <code>~/Library/Application Support/TextAnw</code> (khoảng 1,6 GB). Trong Cài đặt hệ thống › Quyền riêng tư &amp; Bảo mật, bạn có thể gỡ Mixspeak khỏi Micro và Trợ năng.</span><span lang="en">Quit Mixspeak from the menu bar, drag it from Applications to the Trash, then delete the recognition data folder <code>~/Library/Application Support/TextAnw</code> (about 1.6 GB). In System Settings › Privacy &amp; Security you can also remove Mixspeak from Microphone and Accessibility.</span></p>
+      </details>
+      <details>
+        <summary><span lang="vi">Gặp lỗi hoặc muốn góp ý?</span><span lang="en">Found a problem or have an idea?</span></summary>
+        <p><span lang="vi">Gửi thư tới <a href="mailto:dzungvucs@gmail.com?subject=Mixspeak%20-%20G%C3%B3p%20%C3%BD">dzungvucs@gmail.com</a>. Đây là bản thử nghiệm, mọi góp ý đều quý.</span><span lang="en">Write to <a href="mailto:dzungvucs@gmail.com?subject=Mixspeak%20Feedback">dzungvucs@gmail.com</a>. This is a preview, so every note helps.</span></p>
+      </details>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="./"><img src="assets/icon-256.png" alt="" width="24" height="24">Mixspeak</a>
+    <nav>
+      <a href="privacy.html"><span lang="vi">Quyền riêng tư</span><span lang="en">Privacy</span></a>
+      <a href="mailto:dzungvucs@gmail.com?subject=Mixspeak"><span lang="vi">Liên hệ</span><span lang="en">Contact</span></a>
+    </nav>
+    <span class="spacer"></span>
+    <span>© 2026 Luwis Soft</span>
+  </div>
+</footer>
+
+<script src="assets/site.js"></script>
+</body>
+</html>

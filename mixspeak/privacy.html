@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="vi" data-lang="vi"
+  data-title-vi="Mixspeak — Chính sách quyền riêng tư"
+  data-title-en="Mixspeak — Privacy Policy"
+  data-description-vi="Mixspeak làm gì với giọng nói và dữ liệu của bạn: xử lý trên máy, không lưu âm thanh, kết nối mạng duy nhất là tải dữ liệu nhận diện."
+  data-description-en="What Mixspeak does with your voice and data: processed on your Mac, audio never kept, the only network connection is the recognition data download.">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mixspeak — Chính sách quyền riêng tư</title>
+<meta name="description" content="Mixspeak làm gì với giọng nói và dữ liệu của bạn: xử lý trên máy, không lưu âm thanh, kết nối mạng duy nhất là tải dữ liệu nhận diện.">
+<link rel="icon" type="image/png" sizes="64x64" href="assets/favicon-64.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="assets/icon-256.png" alt="" width="28" height="28">Mixspeak</a>
+    <span class="spacer"></span>
+    <div class="lang-switch" role="group" aria-label="Ngôn ngữ / Language">
+      <button type="button" data-set-lang="vi" aria-pressed="true">VI</button>
+      <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
+    </div>
+    <a class="button small get" href="./#install"><span lang="vi">Tải về</span><span lang="en">Download</span></a>
+  </div>
+</header>
+
+<main class="doc">
+<div class="narrow">
+
+<div lang="vi">
+  <h1>Chính sách quyền riêng tư</h1>
+  <p class="updated">Áp dụng từ ngày 6 tháng 12 năm 2026 · Mixspeak 0.1</p>
+
+  <p>Mixspeak là app trên thanh menu của Mac, chuyển lời bạn nói thành chữ và chèn vào ô bạn đang nhập. Mọi việc diễn ra ngay trên máy của bạn. Trang này nói rõ Mixspeak làm gì với dữ liệu của bạn — và không làm gì.</p>
+
+  <h2>Tóm tắt</h2>
+  <ul>
+    <li>Giọng nói của bạn không rời khỏi máy và không bao giờ được lưu lại.</li>
+    <li>Mixspeak không có tài khoản, không quảng cáo, không thu thập thống kê và không gửi báo cáo nào về cho chúng tôi.</li>
+    <li>Kết nối mạng duy nhất là tải dữ liệu nhận diện lúc cài đặt.</li>
+  </ul>
+
+  <h2>Giọng nói</h2>
+  <p>Micro chỉ được mở trong một lượt nói — từ lúc bạn bấm phím bắt đầu tới lúc bấm kết thúc, bấm Esc để huỷ, hoặc lượt tự dừng. Âm thanh chỉ nằm trong bộ nhớ, được nhận diện ngay trên máy bằng mô hình Whisper, rồi bị xoá ngay sau đó. Âm thanh không bao giờ được ghi ra ổ đĩa, kể cả khi lượt bị huỷ, gặp lỗi hay app bị tắt giữa chừng.</p>
+
+  <h2>Chữ được chèn</h2>
+  <p>Mixspeak chèn chữ bằng cách dán vào ô đang chọn: tạm đặt chữ vào bộ nhớ copy, giả lập phím ⌘V, rồi trả lại nội dung bộ nhớ copy như cũ. Nếu không chèn được (bạn đã chuyển sang ô khác, không có ô nhập, hoặc app không nhận chữ), chữ được để lại trong bộ nhớ copy để bạn tự dán — lúc đó nội dung copy trước đó bị thay. Mixspeak không lưu lại chữ đã nói.</p>
+
+  <h2>Quyền Trợ năng</h2>
+  <p>macOS yêu cầu quyền Trợ năng để một app nghe được phím tắt ở mọi nơi, biết ô nào đang được chọn và chèn chữ vào đó. Mixspeak chỉ dùng quyền này để:</p>
+  <ul>
+    <li>nhận phím tắt của Mixspeak (các phím khác đi qua bình thường, không bị ghi lại);</li>
+    <li>biết ô đang được chọn, vị trí con trỏ, độ dài nội dung ô và ký tự ngay trước con trỏ — để thêm khoảng trắng cho đúng và kiểm tra chữ đã vào ô;</li>
+    <li>nhờ các app dựng trên Chrome hoặc Electron (như Chrome, Zalo, FPT Chat) bật thông tin trợ năng để Mixspeak thấy được ô nhập của chúng. Các app này có thể giữ thông tin đó bật cho tới khi được mở lại.</li>
+  </ul>
+
+  <h2>Dữ liệu lưu trên máy của bạn</h2>
+  <table>
+    <tr><th>Gì</th><th>Ở đâu</th></tr>
+    <tr><td>Dữ liệu nhận diện (mô hình Whisper, khoảng 1,6 GB)</td><td><code>~/Library/Application Support/TextAnw/Models</code></td></tr>
+    <tr><td>Cài đặt: chế độ ngôn ngữ, phím tắt, micro đã chọn, âm báo, từ điển riêng, mở cùng máy, và tên các app cần được nhờ hiện ô nhập</td><td>Cài đặt của app trong macOS (<code>com.luwissoft.mixspeak</code>)</td></tr>
+    <tr><td>Thông điệp kỹ thuật như app nào vừa được chèn chữ, thời gian xử lý — không bao giờ có chữ bạn nói hay âm thanh</td><td>Nhật ký hệ thống của macOS trên máy bạn, macOS tự xoá theo thời gian</td></tr>
+  </table>
+  <p>Không dữ liệu nào trong số này được gửi đi đâu.</p>
+
+  <h2>Danh sách đầy đủ các kết nối mạng</h2>
+  <p>Mixspeak chỉ kết nối mạng trong một trường hợp: tải dữ liệu nhận diện từ <code>huggingface.co</code> (kho chính thức của whisper.cpp trên Hugging Face), lúc cài đặt lần đầu hoặc khi bạn chọn tải lại trong Cài đặt. Lượt tải này không mang theo thông tin gì về bạn ngoài những gì mọi lượt tải trên web đều có (như địa chỉ IP). Ngoài ra Mixspeak không kết nối tới máy chủ nào.</p>
+
+  <h2>Xoá dữ liệu</h2>
+  <p>Thoát Mixspeak, kéo app vào Thùng rác, xoá thư mục <code>~/Library/Application Support/TextAnw</code>, và nếu muốn, chạy lệnh <code>defaults delete com.luwissoft.mixspeak</code> trong Terminal để xoá cài đặt. Trong Cài đặt hệ thống › Quyền riêng tư &amp; Bảo mật, bạn có thể gỡ Mixspeak khỏi Micro và Trợ năng.</p>
+
+  <h2>Trẻ em</h2>
+  <p>Mixspeak không dành cho trẻ em dưới 13 tuổi và không thu thập dữ liệu của bất kỳ ai.</p>
+
+  <h2>Trang web này</h2>
+  <p>Trang web được GitHub Pages phục vụ. Trang không dùng cookie, không có script theo dõi; lựa chọn ngôn ngữ chỉ được nhớ trong trình duyệt của bạn. GitHub có thể ghi nhận địa chỉ IP như mọi máy chủ web — xem chính sách quyền riêng tư của GitHub.</p>
+
+  <h2>Thay đổi và liên hệ</h2>
+  <p>Nếu Mixspeak thay đổi cách xử lý dữ liệu, trang này sẽ được cập nhật kèm ngày áp dụng mới. Câu hỏi về quyền riêng tư: <a href="mailto:dzungvucs@gmail.com?subject=Mixspeak%20-%20Quy%E1%BB%81n%20ri%C3%AAng%20t%C6%B0">dzungvucs@gmail.com</a>.</p>
+  <p>© 2026 Luwis Soft</p>
+</div>
+
+<div lang="en">
+  <h1>Privacy Policy</h1>
+  <p class="updated">Effective December 6, 2026 · Mixspeak 0.1</p>
+
+  <p>Mixspeak is a menu bar app for the Mac that turns what you say into text and inserts it into the field you are typing in. Everything happens on your Mac. This page explains what Mixspeak does with your data — and what it doesn't.</p>
+
+  <h2>In short</h2>
+  <ul>
+    <li>Your voice never leaves your Mac and is never stored.</li>
+    <li>Mixspeak has no account, no ads, no analytics, and sends no reports back to us.</li>
+    <li>The only network connection is the recognition data download during setup.</li>
+  </ul>
+
+  <h2>Your voice</h2>
+  <p>The microphone is only open during a take — from the moment you press the start shortcut until you press it again, press Esc to cancel, or the take stops on its own. Audio only lives in memory, is recognised on your Mac by the Whisper model, and is dropped right after. Audio is never written to disk, even when a take is cancelled, fails, or the app is quit mid-sentence.</p>
+
+  <h2>Inserted text</h2>
+  <p>Mixspeak inserts text by pasting into the selected field: it puts the text on the clipboard for a moment, sends ⌘V, then puts your clipboard back as it was. If the text can't go in (you moved to another field, there is no text field, or the app won't accept it), the text is left on the clipboard for you to paste — replacing what you had copied. Mixspeak does not keep what you said.</p>
+
+  <h2>Accessibility permission</h2>
+  <p>macOS requires the Accessibility permission for an app to hear a shortcut everywhere, see which field is selected and type into it. Mixspeak only uses it to:</p>
+  <ul>
+    <li>receive Mixspeak's own shortcuts (other keys pass through untouched and are not recorded);</li>
+    <li>see the selected field, the cursor position, the field's length and the character just before the cursor — to add a space where needed and to check the text went in;</li>
+    <li>ask apps built on Chrome or Electron (such as Chrome, Zalo, FPT Chat) to turn on their accessibility information so Mixspeak can see their text fields. Those apps may keep it on until they are reopened.</li>
+  </ul>
+
+  <h2>Data kept on your Mac</h2>
+  <table>
+    <tr><th>What</th><th>Where</th></tr>
+    <tr><td>Recognition data (the Whisper model, about 1.6 GB)</td><td><code>~/Library/Application Support/TextAnw/Models</code></td></tr>
+    <tr><td>Settings: language mode, shortcuts, chosen microphone, sounds, personal dictionary, open at login, and the names of apps that needed help showing their text fields</td><td>The app's macOS settings (<code>com.luwissoft.mixspeak</code>)</td></tr>
+    <tr><td>Technical messages such as which app text went into and how long it took — never what you said and never audio</td><td>macOS's system log on your Mac, which macOS clears over time</td></tr>
+  </table>
+  <p>None of this is sent anywhere.</p>
+
+  <h2>The complete list of network connections</h2>
+  <p>Mixspeak connects to the network in one case only: downloading the recognition data from <code>huggingface.co</code> (the official whisper.cpp repository on Hugging Face), during first setup or when you choose to download it again in Settings. That download carries nothing about you beyond what any web download does (such as your IP address). Mixspeak connects to no other server.</p>
+
+  <h2>Deleting your data</h2>
+  <p>Quit Mixspeak, move the app to the Trash, delete the folder <code>~/Library/Application Support/TextAnw</code>, and if you like run <code>defaults delete com.luwissoft.mixspeak</code> in Terminal to remove its settings. In System Settings › Privacy &amp; Security you can also remove Mixspeak from Microphone and Accessibility.</p>
+
+  <h2>Children</h2>
+  <p>Mixspeak is not directed at children under 13 and collects no data from anyone.</p>
+
+  <h2>This website</h2>
+  <p>This website is served by GitHub Pages. It uses no cookies and no tracking scripts; your language choice is only remembered in your browser. GitHub may log IP addresses like any web server — see GitHub's privacy statement.</p>
+
+  <h2>Changes and contact</h2>
+  <p>If Mixspeak changes how it handles data, this page will be updated with a new effective date. Privacy questions: <a href="mailto:dzungvucs@gmail.com?subject=Mixspeak%20Privacy">dzungvucs@gmail.com</a>.</p>
+  <p>© 2026 Luwis Soft</p>
+</div>
+
+</div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="./"><img src="assets/icon-256.png" alt="" width="24" height="24">Mixspeak</a>
+    <nav>
+      <a href="./"><span lang="vi">Trang chủ</span><span lang="en">Home</span></a>
+      <a href="mailto:dzungvucs@gmail.com?subject=Mixspeak"><span lang="vi">Liên hệ</span><span lang="en">Contact</span></a>
+    </nav>
+    <span class="spacer"></span>
+    <span>© 2026 Luwis Soft</span>
+  </div>
+</footer>
+
+<script src="assets/site.js"></script>
+</body>
+</html>

@@ -1,0 +1,156 @@
+// Mixspeak site: language switch, version line from download/version.json, the hero
+// demo, and reveal-on-scroll. No tracking, no cookies; the language choice is kept in
+// localStorage on this device only.
+(function () {
+  "use strict";
+  var root = document.documentElement;
+
+  // ---- Language -----------------------------------------------------------------
+  var KEY = "mixspeak-lang";
+  function pickLanguage() {
+    var asked = new URLSearchParams(location.search).get("lang");
+    if (asked === "vi" || asked === "en") return asked;
+    try { var saved = localStorage.getItem(KEY); if (saved === "vi" || saved === "en") return saved; } catch (e) {}
+    return "vi";
+  }
+  function setLanguage(lang, remember) {
+    root.dataset.lang = lang;
+    root.lang = lang;
+    var title = root.getAttribute("data-title-" + lang);
+    if (title) document.title = title;
+    var description = root.getAttribute("data-description-" + lang);
+    var meta = document.querySelector('meta[name="description"]');
+    if (description && meta) meta.setAttribute("content", description);
+    document.querySelectorAll("[data-set-lang]").forEach(function (button) {
+      button.setAttribute("aria-pressed", String(button.dataset.setLang === lang));
+    });
+    if (remember) { try { localStorage.setItem(KEY, lang); } catch (e) {} }
+    renderVersion();
+    if (demo) demo.relabel();
+  }
+  document.querySelectorAll("[data-set-lang]").forEach(function (button) {
+    button.addEventListener("click", function () { setLanguage(button.dataset.setLang, true); });
+  });
+
+  // ---- Version line ---------------------------------------------------------------
+  // download/version.json is written by the app's release script next to the DMG.
+  var release = null;
+  function size(bytes, lang) {
+    var mb = bytes / 1048576;
+    var text = mb.toFixed(1);
+    return (lang === "vi" ? text.replace(".", ",") : text) + " MB";
+  }
+  function renderVersion() {
+    if (!release) return;
+    var lang = root.dataset.lang;
+    var line = lang === "vi"
+      ? "Phiên bản " + release.version + " · " + size(release.bytes, lang) + " · macOS " + release.minimumMacOS + " trở lên · chip Apple"
+      : "Version " + release.version + " · " + size(release.bytes, lang) + " · macOS " + release.minimumMacOS + " or later · Apple silicon";
+    document.querySelectorAll("[data-version-line]").forEach(function (el) {
+      el.querySelectorAll("[lang]").forEach(function (span) { span.textContent = line; });
+    });
+  }
+  if (document.querySelector("[data-version-line]") && location.protocol !== "file:") {
+    fetch("download/version.json", { cache: "no-cache" })
+      .then(function (response) { return response.ok ? response.json() : null; })
+      .then(function (json) { if (json && json.version) { release = json; renderVersion(); } })
+      .catch(function () {});
+  }
+
+  // ---- Hero demo --------------------------------------------------------------------
+  // One take as the app does it: shortcut, listening pill with a running clock,
+  // shortcut again, processing, the whole sentence pasted at once, "Inserted", sent.
+  var demo = (function () {
+    var stage = document.querySelector(".stage");
+    if (!stage) return null;
+    var pill = stage.querySelector("[data-pill]");
+    var keys = stage.querySelector("[data-keys]");
+    var typed = stage.querySelector("[data-typed]");
+    var placeholder = stage.querySelector("[data-placeholder]");
+    var chat = stage.querySelector("[data-chat]");
+    var clock = stage.querySelector("[data-clock]");
+    var sentences = [
+      "Anh deploy bản fix lên staging giúp em nhé.",
+      "Chiều nay mình sync về sprint backlog nha.",
+      "Đã tạo pull request, anh review giúp em."
+    ];
+    var replies = ["Ok em 👍", "Được, 3 giờ nhé.", "Để anh xem."];
+    var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    var timers = [];
+    var running = false;
+    var index = 0;
+
+    function later(ms, fn) { timers.push(setTimeout(fn, ms)); }
+    function clear() { timers.forEach(clearTimeout); timers = []; }
+    function press() { keys.classList.add("pressed"); later(220, function () { keys.classList.remove("pressed"); }); }
+    function showPill(state) { pill.dataset.show = state; pill.classList.add("show"); }
+    function setTyped(text) {
+      typed.textContent = text;
+      placeholder.style.display = text ? "none" : "";
+    }
+    function bubble(text, side) {
+      var b = document.createElement("div");
+      b.className = "bubble " + side;
+      b.textContent = text;
+      chat.appendChild(b);
+      while (chat.children.length > 4) chat.removeChild(chat.firstElementChild);
+    }
+
+    function staticFrame() {
+      setTyped(sentences[0]);
+      showPill("inserted");
+    }
+
+    function take() {
+      var sentence = sentences[index % sentences.length];
+      var reply = replies[index % replies.length];
+      index += 1;
+      setTyped("");
+      later(700, function () {
+        press();
+        clock.textContent = "0:00";
+        showPill("listening");
+      });
+      later(1700, function () { clock.textContent = "0:01"; });
+      later(2700, function () { clock.textContent = "0:02"; });
+      later(3300, function () { press(); showPill("processing"); });
+      later(4200, function () {
+        setTyped(sentence);
+        typed.classList.remove("flash"); void typed.offsetWidth; typed.classList.add("flash");
+        showPill("inserted");
+      });
+      later(5300, function () { pill.classList.remove("show"); });
+      later(6300, function () { setTyped(""); bubble(sentence, "out"); });
+      later(7300, function () { bubble(reply, "in"); });
+      later(8600, function () { if (running) take(); });
+    }
+
+    function start() { if (running || reduced) return; running = true; take(); }
+    function stop() { running = false; clear(); pill.classList.remove("show"); }
+
+    if (reduced) { staticFrame(); }
+    if ("IntersectionObserver" in window) {
+      new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) { entry.isIntersecting ? start() : stop(); });
+      }, { threshold: 0.3 }).observe(stage);
+    } else { start(); }
+    document.addEventListener("visibilitychange", function () { document.hidden ? stop() : start(); });
+
+    return { relabel: function () {} };   // pill labels switch through [lang] spans
+  })();
+
+  // ---- Reveal on scroll ---------------------------------------------------------------
+  var reveals = document.querySelectorAll(".reveal");
+  if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    var observer = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) { entry.target.classList.add("in"); observer.unobserve(entry.target); }
+      });
+    }, { rootMargin: "0px 0px -8% 0px" });
+    reveals.forEach(function (el) { observer.observe(el); });
+  } else {
+    reveals.forEach(function (el) { el.classList.add("in"); });
+  }
+
+  setLanguage(pickLanguage(), false);
+})();

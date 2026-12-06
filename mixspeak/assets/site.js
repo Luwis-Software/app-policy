@@ -11,7 +11,7 @@
     var asked = new URLSearchParams(location.search).get("lang");
     if (asked === "vi" || asked === "en") return asked;
     try { var saved = localStorage.getItem(KEY); if (saved === "vi" || saved === "en") return saved; } catch (e) {}
-    return "vi";
+    return "en";
   }
   function setLanguage(lang, remember) {
     root.dataset.lang = lang;
@@ -44,8 +44,8 @@
     if (!release) return;
     var lang = root.dataset.lang;
     var line = lang === "vi"
-      ? "Phiên bản " + release.version + " · " + size(release.bytes, lang) + " · macOS " + release.minimumMacOS + " trở lên · chip Apple"
-      : "Version " + release.version + " · " + size(release.bytes, lang) + " · macOS " + release.minimumMacOS + " or later · Apple silicon";
+      ? "Phiên bản " + release.version + " · " + size(release.bytes, lang) + " · macOS " + release.minimumMacOS + " trở lên"
+      : "Version " + release.version + " · " + size(release.bytes, lang) + " · macOS " + release.minimumMacOS + " or later";
     document.querySelectorAll("[data-version-line]").forEach(function (el) {
       el.querySelectorAll("[lang]").forEach(function (span) { span.textContent = line; });
     });
@@ -70,11 +70,11 @@
     var chat = stage.querySelector("[data-chat]");
     var clock = stage.querySelector("[data-clock]");
     var sentences = [
-      "Anh deploy bản fix lên staging giúp em nhé.",
-      "Chiều nay mình sync về sprint backlog nha.",
-      "Đã tạo pull request, anh review giúp em."
+      "Meeting chiều nay dời sang 3 giờ nha.",
+      "Em gửi file báo cáo trước deadline nhé.",
+      "Cuối tuần đi cafe brunch không?"
     ];
-    var replies = ["Ok em 👍", "Được, 3 giờ nhé.", "Để anh xem."];
+    var replies = ["Ok em 👍", "Cảm ơn em nha!", "Đi luôn!"];
     var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     var timers = [];
     var running = false;
@@ -138,6 +138,20 @@
 
     return { relabel: function () {} };   // pill labels switch through [lang] spans
   })();
+
+  // ---- Top bar: offer the download once the hero's own button has scrolled away -------
+  var topbar = document.querySelector(".topbar");
+  var heroDownload = document.querySelector("[data-hero-download]");
+  if (topbar && heroDownload && "IntersectionObserver" in window) {
+    new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        var above = entry.boundingClientRect.top < 0;
+        topbar.classList.toggle("scrolled", !entry.isIntersecting && above);
+      });
+    }).observe(heroDownload);
+  } else if (topbar) {
+    topbar.classList.add("scrolled");
+  }
 
   // ---- Reveal on scroll ---------------------------------------------------------------
   var reveals = document.querySelectorAll(".reveal");

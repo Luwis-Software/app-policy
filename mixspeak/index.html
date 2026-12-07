@@ -22,7 +22,7 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <!-- Raise ?v= whenever site.css or site.js change, so browsers never mix an old file with a new page. -->
-<link rel="stylesheet" href="assets/site.css?v=2">
+<link rel="stylesheet" href="assets/site.css?v=3">
 </head>
 <body>
 
@@ -60,7 +60,10 @@
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 19h16"/></svg>
           <span lang="vi">Tải Mixspeak cho Mac</span><span lang="en">Download for Mac</span>
         </a>
-        <a class="button ghost" href="#how"><span lang="vi">Xem cách dùng</span><span lang="en">See how it works</span></a>
+        <a class="button ghost" href="#video">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg>
+          <span lang="vi">Xem video</span><span lang="en">Watch the video</span>
+        </a>
       </div>
       <div class="trust">
         <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span lang="vi">Đã được Apple kiểm tra</span><span lang="en">Checked by Apple</span></span>
@@ -116,6 +119,40 @@
       <strong><span lang="vi">Dành cho Mac</span><span lang="en">Made for Mac</span></strong>
       <span><span lang="vi">Nhẹ, nằm gọn trên thanh menu</span><span lang="en">Light, tucked in the menu bar</span></span>
     </div>
+  </div>
+</section>
+
+<!-- Video: self-hosted, nothing loads until Play -->
+<section class="center" id="video">
+  <div class="wrap">
+    <h2 id="video-title"><span lang="vi">Xem Mixspeak trong chưa đầy một phút</span><span lang="en">See it in under a minute</span></h2>
+    <p class="lede"><span lang="vi">Nói một câu tiếng Việt chen tiếng Anh, chữ hiện ngay trong khung chat — cùng vài điều nhỏ giúp bạn yên tâm.</span><span lang="en">Say a sentence in Vietnamese with English mixed in and watch it land in a chat — plus the small things that keep you covered.</span></p>
+    <figure class="player reveal" data-player>
+      <div class="frame">
+        <video controls preload="none" playsinline width="1920" height="1080" poster="assets/video/mixspeak-intro-poster.jpg" aria-labelledby="video-title" aria-describedby="video-note">
+          <source src="assets/video/mixspeak-intro.mp4" type="video/mp4">
+          <a href="assets/video/mixspeak-intro.mp4"><span lang="vi">Tải video</span><span lang="en">Download the video</span></a>
+        </video>
+        <button type="button" class="play" data-play hidden>
+          <span class="disc"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span>
+          <span class="sr-only"><span lang="vi">Phát video, 49 giây</span><span lang="en">Play the video, 49 seconds</span></span>
+        </button>
+      </div>
+    </figure>
+    <p class="video-note" id="video-note"><span lang="vi">0:49 · có nhạc nền</span><span lang="en">0:49 · with music · on-screen text in Vietnamese</span></p>
+    <details class="transcript">
+      <summary><span lang="vi">Nội dung video (bản chữ)</span><span lang="en">What's in the video (text version)</span></summary>
+      <ol>
+        <li><time>0:00</time><span><span lang="vi">Mixspeak — Nói thay vì gõ, ngay trên Mac của bạn.</span><span lang="en">Mixspeak — Talk instead of type, right on your Mac.</span></span></li>
+        <li><time>0:04</time><span><span lang="vi">Bạn nói: “Meeting chiều nay dời sang 3 giờ nha.” Tiếng Việt chen tiếng Anh — trong cùng một câu.</span><span lang="en">You say: “Meeting chiều nay dời sang 3 giờ nha.” Vietnamese with English mixed in — in the same sentence.</span></span></li>
+        <li><time>0:11</time><span><span lang="vi">Trong nhóm chat: bấm phím, nói, bấm lại — chữ hiện ngay ô bạn đang gõ.</span><span lang="en">In a group chat: press the shortcut, speak, press it again — the text appears right in the box you're typing in.</span></span></li>
+        <li><time>0:20</time><span><span lang="vi">Dùng ngay trong hầu hết mọi app. Tin nhắn, email, ghi chú hay tìm kiếm — chỉ cần nói.</span><span lang="en">Works in almost every app. Messages, email, notes or search — just speak.</span></span></li>
+        <li><time>0:27</time><span><span lang="vi">Từ điển riêng: viết đúng cả tên riêng — tên người, công ty, sản phẩm, đúng cả chữ hoa.</span><span lang="en">Your own word list: names of people, companies and products come out right, capitals included.</span></span></li>
+        <li><time>0:34</time><span><span lang="vi">Không bao giờ mất chữ. Lỡ bấm sang chỗ khác? Chữ vẫn nằm sẵn — chỉ cần ⌘V.</span><span lang="en">Never lose your words. Clicked somewhere else? The text is still waiting — just press ⌘V.</span></span></li>
+        <li><time>0:38</time><span><span lang="vi">Giọng nói của bạn không rời khỏi máy: không cần mạng, không lưu giọng nói, chạy ngay trên máy, Apple đã kiểm tra.</span><span lang="en">Your voice never leaves your Mac: works offline, keeps no recordings, runs on your Mac, checked by Apple.</span></span></li>
+        <li><time>0:43</time><span><span lang="vi">Nói như bạn vẫn nói. Chữ hiện đúng chỗ bạn gõ. Tải Mixspeak cho Mac.</span><span lang="en">Talk the way you talk. Text lands where you type. Download Mixspeak for Mac.</span></span></li>
+      </ol>
+    </details>
   </div>
 </section>
 
@@ -330,6 +367,6 @@
   </div>
 </footer>
 
-<script src="assets/site.js?v=2"></script>
+<script src="assets/site.js?v=3"></script>
 </body>
 </html>

@@ -139,6 +139,23 @@
     return { relabel: function () {} };   // pill labels switch through [lang] spans
   })();
 
+  // ---- Video: our play button over the cover; native controls once it plays ----------
+  // Without this script the video simply keeps its native controls.
+  var player = document.querySelector("[data-player]");
+  if (player) {
+    var video = player.querySelector("video");
+    var play = player.querySelector("[data-play]");
+    video.removeAttribute("controls");
+    play.hidden = false;
+    play.addEventListener("click", function () {
+      play.hidden = true;
+      video.controls = true;
+      video.focus();
+      var started = video.play();
+      if (started && started.catch) started.catch(function () {});
+    });
+  }
+
   // ---- Top bar: offer the download once the hero's own button has scrolled away -------
   var topbar = document.querySelector(".topbar");
   var heroDownload = document.querySelector("[data-hero-download]");

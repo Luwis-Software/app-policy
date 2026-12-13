@@ -1,7 +1,7 @@
 {
-  "version": "0.1.1",
-  "build": "2",
-  "bytes": 4315155,
+  "version": "0.1.2",
+  "build": "3",
+  "bytes": 4315210,
   "date": "2026-12-13",
   "minimumMacOS": "26"
 }

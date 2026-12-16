@@ -260,6 +260,14 @@ h2 { margin: 0 auto 16px; max-width: 22ch; font-size: clamp(2rem, 3.6vw + .8rem,
 }
 .feature .shot img { position: relative; }
 .pills { position: relative; display: grid; gap: 6px; justify-items: center; }
+/* Sentence polishing: what you said, and what goes in */
+.refine { position: relative; display: grid; gap: 12px; width: min(100%, 440px); }
+.refine figure { margin: 0; padding: 16px 20px; border-radius: 20px; background: rgba(25, 13, 28, 0.72); border: 1px solid var(--line); }
+.refine figure.out { background: rgba(42, 24, 50, 0.92); border-color: rgba(255, 154, 122, 0.35); }
+.refine figcaption { margin-bottom: 6px; font-size: 13px; font-weight: 650; letter-spacing: 0.02em; color: var(--muted); }
+.feature .refine p { color: var(--text); font-size: 18px; line-height: 1.45; }
+.refine del { color: var(--muted); text-decoration-color: #ff6b6b; text-decoration-thickness: 2px; }
+.refine mark { background: none; color: var(--accent); font-weight: 700; }
 .pills img { width: auto; max-width: 100%; }
 .feature h3 { text-wrap: balance; margin: 0 0 12px; font-size: clamp(1.7rem, 2vw + 1rem, 2.4rem); line-height: 1.12; letter-spacing: -0.015em; }
 .feature p { margin: 0; color: var(--muted); font-size: 17px; }

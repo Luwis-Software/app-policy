@@ -12,7 +12,7 @@
 <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon-64.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <!-- Raise ?v= whenever site.css or site.js change, so browsers never mix an old file with a new page. -->
-<link rel="stylesheet" href="assets/site.css?v=3">
+<link rel="stylesheet" href="assets/site.css?v=4">
 </head>
 <body>
 
@@ -33,7 +33,7 @@
 
 <div lang="en">
   <h1>Privacy Policy</h1>
-  <p class="updated">Effective December 6, 2026 · Mixspeak 0.1</p>
+  <p class="updated">Effective December 15, 2026 · Mixspeak 1.0</p>
 
   <p>Mixspeak is a menu bar app for the Mac that turns what you say into text and inserts it into the field you are typing in. Everything happens on your Mac. This page explains what Mixspeak does with your data — and what it doesn't.</p>
 
@@ -48,7 +48,7 @@
   <p>The microphone is only open during a take — from the moment you press the start shortcut until you press it again, press Esc to cancel, or the take stops on its own. Audio only lives in memory, is turned into text on your Mac, and is deleted right after. Audio is never written to disk, even when a take is cancelled, fails, or the app is quit mid-sentence.</p>
 
   <h2>Inserted text</h2>
-  <p>Mixspeak inserts text by pasting into the selected field: it puts the text on the clipboard for a moment, sends ⌘V, then puts your clipboard back as it was. If the text can't go in (you moved to another field, there is no text field, or the app won't accept it), the text is left on the clipboard for you to paste — replacing what you had copied. Mixspeak does not keep what you said.</p>
+  <p>Mixspeak inserts text by pasting into the selected field: it puts the text on the clipboard for a moment, sends ⌘V, then puts your clipboard back as it was. If the text can't go in (you moved to another field, there is no text field, or the app won't accept it), the text is left on the clipboard for you to paste — replacing what you had copied. Mixspeak does not keep what you said. The text it just inserted — and, when Sentence polishing tidied it, your words as first recognized — stays in memory only until your next take, so "Say again" and "Put back the original" can work on it. It is never written to disk.</p>
 
   <h2>Typing into other apps (the Accessibility permission)</h2>
   <p>macOS requires this permission (called Accessibility in System Settings) for an app to hear a shortcut everywhere, see which box is selected and put text into it. Mixspeak only uses it to:</p>
@@ -62,7 +62,7 @@
   <table>
     <tr><th>What</th><th>Where</th></tr>
     <tr><td>Recognition data (the Whisper model, about 1.6 GB)</td><td><code>~/Library/Application Support/TextAnw/Models</code></td></tr>
-    <tr><td>Settings: language mode, shortcuts, chosen microphone, sounds, personal dictionary, open at login, and the names of apps that needed help showing their text fields</td><td>The app's macOS settings (<code>com.luwissoft.mixspeak</code>)</td></tr>
+    <tr><td>Settings: language mode, shortcuts, chosen microphone, sounds, personal dictionary, whether Sentence polishing is on, open at login, and the names of apps that needed help showing their text fields</td><td>The app's macOS settings (<code>com.luwissoft.mixspeak</code>)</td></tr>
     <tr><td>Technical messages such as which app text went into and how long it took — never what you said and never audio</td><td>macOS's system log on your Mac, which macOS clears over time</td></tr>
   </table>
   <p>None of this is sent anywhere.</p>
@@ -86,7 +86,7 @@
 
 <div lang="vi">
   <h1>Chính sách quyền riêng tư</h1>
-  <p class="updated">Áp dụng từ ngày 6 tháng 12 năm 2026 · Mixspeak 0.1</p>
+  <p class="updated">Áp dụng từ ngày 15 tháng 12 năm 2026 · Mixspeak 1.0</p>
 
   <p>Mixspeak là app trên thanh menu của Mac, chuyển lời bạn nói thành chữ và chèn vào ô bạn đang nhập. Mọi việc diễn ra ngay trên máy của bạn. Trang này nói rõ Mixspeak làm gì với dữ liệu của bạn — và không làm gì.</p>
 
@@ -101,7 +101,7 @@
   <p>Micro chỉ được mở trong một lượt nói — từ lúc bạn bấm phím bắt đầu tới lúc bấm kết thúc, bấm Esc để huỷ, hoặc lượt tự dừng. Âm thanh chỉ nằm trong bộ nhớ, được chuyển thành chữ ngay trên máy, rồi bị xoá ngay sau đó. Âm thanh không bao giờ được ghi ra ổ đĩa, kể cả khi lượt bị huỷ, gặp lỗi hay app bị tắt giữa chừng.</p>
 
   <h2>Chữ được chèn</h2>
-  <p>Mixspeak chèn chữ bằng cách dán vào ô đang chọn: tạm đặt chữ vào bộ nhớ copy, giả lập phím ⌘V, rồi trả lại nội dung bộ nhớ copy như cũ. Nếu không chèn được (bạn đã chuyển sang ô khác, không có ô nhập, hoặc app không nhận chữ), chữ được để lại trong bộ nhớ copy để bạn tự dán — lúc đó nội dung copy trước đó bị thay. Mixspeak không lưu lại chữ đã nói.</p>
+  <p>Mixspeak chèn chữ bằng cách dán vào ô đang chọn: tạm đặt chữ vào bộ nhớ copy, giả lập phím ⌘V, rồi trả lại nội dung bộ nhớ copy như cũ. Nếu không chèn được (bạn đã chuyển sang ô khác, không có ô nhập, hoặc app không nhận chữ), chữ được để lại trong bộ nhớ copy để bạn tự dán — lúc đó nội dung copy trước đó bị thay. Mixspeak không lưu lại chữ đã nói. Chữ vừa chèn — và bản nhận diện ban đầu khi Hoàn thiện câu đã dọn lại — chỉ nằm trong bộ nhớ tới lượt nói sau, để "Nói lại" và "Thay bằng bản gốc" dùng được. Chúng không bao giờ được ghi ra ổ đĩa.</p>
 
   <h2>Cho phép gõ chữ vào app khác (quyền Trợ năng)</h2>
   <p>macOS yêu cầu quyền này (trong Cài đặt hệ thống gọi là Trợ năng) để một app nghe được phím tắt ở mọi nơi, biết ô nào đang được chọn và đặt chữ vào đó. Mixspeak chỉ dùng quyền này để:</p>
@@ -115,7 +115,7 @@
   <table>
     <tr><th>Gì</th><th>Ở đâu</th></tr>
     <tr><td>Dữ liệu nhận diện (mô hình Whisper, khoảng 1,6 GB)</td><td><code>~/Library/Application Support/TextAnw/Models</code></td></tr>
-    <tr><td>Cài đặt: chế độ ngôn ngữ, phím tắt, micro đã chọn, âm báo, từ điển riêng, mở cùng máy, và tên các app cần được nhờ hiện ô nhập</td><td>Cài đặt của app trong macOS (<code>com.luwissoft.mixspeak</code>)</td></tr>
+    <tr><td>Cài đặt: chế độ ngôn ngữ, phím tắt, micro đã chọn, âm báo, từ điển riêng, bật hay tắt Hoàn thiện câu, mở cùng máy, và tên các app cần được nhờ hiện ô nhập</td><td>Cài đặt của app trong macOS (<code>com.luwissoft.mixspeak</code>)</td></tr>
     <tr><td>Thông điệp kỹ thuật như app nào vừa được chèn chữ, thời gian xử lý — không bao giờ có chữ bạn nói hay âm thanh</td><td>Nhật ký hệ thống của macOS trên máy bạn, macOS tự xoá theo thời gian</td></tr>
   </table>
   <p>Không dữ liệu nào trong số này được gửi đi đâu.</p>
@@ -152,6 +152,6 @@
   </div>
 </footer>
 
-<script src="assets/site.js?v=3"></script>
+<script src="assets/site.js?v=4"></script>
 </body>
 </html>

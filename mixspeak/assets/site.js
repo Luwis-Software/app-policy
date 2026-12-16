@@ -33,7 +33,9 @@
   });
 
   // ---- Version line ---------------------------------------------------------------
-  // download/version.json is written by the app's release script next to the DMG.
+  // download/version.json is written by the app's release script next to the DMG. Its
+  // "file" is the DMG named with its version, so the download keeps that name; the links
+  // follow it in case the page itself was not updated with the release.
   var release = null;
   function size(bytes, lang) {
     var mb = bytes / 1048576;
@@ -53,7 +55,16 @@
   if (document.querySelector("[data-version-line]") && location.protocol !== "file:") {
     fetch("download/version.json", { cache: "no-cache" })
       .then(function (response) { return response.ok ? response.json() : null; })
-      .then(function (json) { if (json && json.version) { release = json; renderVersion(); } })
+      .then(function (json) {
+        if (!json || !json.version) return;
+        release = json;
+        renderVersion();
+        if (json.file) {
+          document.querySelectorAll("[data-download-link]").forEach(function (link) {
+            link.setAttribute("href", "download/" + json.file);
+          });
+        }
+      })
       .catch(function () {});
   }
 
